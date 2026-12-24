@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T10:56:48Z",
+  "generated": "2026-12-24T10:57:37Z",
   "report_schema_version": 2,
   "status": "no_update",
   "accepted": [],
@@ -123,7 +123,7 @@
       "in_discovery_history": true,
       "verified_seed": true,
       "validation_accepted": true,
-      "validation_reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=0; providers=0; queries=0"
+      "validation_reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=1; providers=1; queries=1"
     },
     {
       "platform": "reddit",
@@ -163,7 +163,7 @@
       "in_discovery_history": true,
       "verified_seed": true,
       "validation_accepted": true,
-      "validation_reason": "platform=tumblr; service=viewer/browser/gallery; identity=blogs; search_intent=0; providers=0; queries=1"
+      "validation_reason": "platform=tumblr; service=viewer/slideshow/gallery; identity=blogs; search_intent=1; providers=1; queries=1"
     },
     {
       "platform": "tumblr",
@@ -303,8 +303,8 @@
   "active_search_languages": [
     "en",
     "es",
-    "fr",
-    "de"
+    "zh",
+    "ja"
   ],
   "language_rotation": [
     "fr",
@@ -318,7 +318,7 @@
     "pt",
     "it"
   ],
-  "search_page2_rotating_language": "fr",
+  "search_page2_rotating_language": "zh",
   "search_backends": [
     "bing-rss",
     "bing-html"
@@ -331,11 +331,11 @@
     5
   ],
   "search_backend_disabled": false,
-  "search_pages_succeeded": 92,
+  "search_pages_succeeded": 91,
   "search_queries_with_results": 72,
   "search_queries_without_results": 0,
   "search_backend_failures": 0,
-  "search_fallbacks": 20,
+  "search_fallbacks": 19,
   "source_candidate_counts": {
     "github": 13,
     "gitlab": 0,
@@ -344,14 +344,14 @@
     "urlscan": 0
   },
   "validation_crash_count": 0,
-  "candidates_discovered": 147,
-  "validated_candidates": 35,
-  "pending_verification_count": 60,
+  "candidates_discovered": 176,
+  "validated_candidates": 54,
+  "pending_verification_count": 62,
   "pending_status_counts": {
     "challenge_blocked": 13,
     "forbidden": 2,
     "rate_limited": 1,
-    "search_strong_but_page_unverified": 38,
+    "search_strong_but_page_unverified": 40,
     "temporary_unavailable": 4,
     "timeout": 2
   },
@@ -373,13 +373,13 @@
       "providers": [],
       "search_evidence": [],
       "first_seen": "2026-12-20T09:46:27Z",
-      "last_attempt": "2026-12-23T10:56:48Z",
-      "last_attempt_epoch": 1798023408.7862642,
-      "attempts": 5,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 6,
       "status": "temporary_unavailable",
       "last_reason": "page unavailable",
       "discovery_score": 6,
-      "next_retry_epoch": 1798628208.7862642
+      "next_retry_epoch": 1798714657.7572415
     },
     {
       "domain": "wenku.baidu.com",
@@ -470,13 +470,13 @@
         "bing-html:34377 , 대전광역시 대덕구 오정동 우편번호 (2/6 pages) findby.co.kr https://findby.co.kr › search 🐤 카카오맵 🧭 구글지도 🪁 빙맵 📦 택배/소포예약 📮 국내요금 🛫 국제/ems 요금 💲 환율조회 🗝️ 개인통관고유부호 📧 우표출력 ... 자세히 읽기"
       ],
       "first_seen": "2026-11-10T11:48:33Z",
-      "last_attempt": "2026-12-22T10:49:42Z",
-      "last_attempt_epoch": 1797936582.5434968,
-      "attempts": 13,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 14,
       "status": "challenge_blocked",
       "last_reason": "challenge/parked page detected",
       "discovery_score": 14,
-      "next_retry_epoch": 1798109382.5434968
+      "next_retry_epoch": 1798282657.7572415
     },
     {
       "domain": "www.yna.co.kr",
@@ -499,13 +499,68 @@
         "bing-html:우크라 영토 20% 러시아에 점령중...동부·동남부 격전 | 연합뉴스 yna.co.kr https://www.yna.co.kr › view 2025년 9월 24일 · 우크라이나 북동부 수미 주와 이에 맞닿은 러시아 북서부 쿠르스크 주에서도 양국 군대의 공방이 벌어지면서 수미 ..."
       ],
       "first_seen": "2026-10-16T19:19:24Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 11,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 12,
       "status": "search_strong_but_page_unverified",
       "last_reason": "platform=twitter/x; service=reader/gallery; identity=media/publication; search_intent=0; providers=0; queries=3",
       "discovery_score": 18,
-      "next_retry_epoch": 1798108539.7210758
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
+      "domain": "hostedsoftware.org",
+      "platform": "tumblr",
+      "queries": [
+        "\"Priviblur frontend\" alternative -news -article -guide -review",
+        "\"Priviblur alternative\" viewer -news -article -guide -review"
+      ],
+      "urls": [
+        "https://hostedsoftware.org/tools/priviblur/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:priviblur: privacy-focused alternative frontend to tumblr priviblur is open-source (agpl-3.0), so you can download, self-host and modify it for free. you only pay for the server you run it on. how do i self-host priviblur? follow the installation guide in the project's repository. put it behind a reverse proxy such as caddy, traefik or nginx proxy manager for https, and back up its data volume regularly.",
+        "bing-rss:priviblur: privacy-focused alternative frontend to tumblr pick priviblur if... you run docker: the repository ships a docker compose file. you want changes to stay open: agpl-3.0 is a copyleft license."
+      ],
+      "first_seen": "2026-11-29T12:37:46Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 14,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 18,
+      "next_retry_epoch": 1798282657.7572415
+    },
+    {
+      "domain": "dubai.dubizzle.com",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter عارض\" \"بدون تسجيل دخول\"",
+        "\"twitter عارض\" \"بدون حساب\""
+      ],
+      "urls": [
+        "https://dubai.dubizzle.com/jobs/search/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html",
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-html:jobs in dubai , uae - dubizzle dubizzle.com https://dubai.dubizzle.com › jobs › search search for jobs careers and vacancies with dubizzle.com. submit your cv for free.",
+        "bing-rss:jobs in dubai, uae - dubizzle search for jobs careers and vacancies with dubizzle.com. submit your cv for free."
+      ],
+      "first_seen": "2026-10-17T04:09:43Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 12,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=2",
+      "discovery_score": 14,
+      "next_retry_epoch": 1798714657.7572415
     },
     {
       "domain": "microsoftedge.microsoft.com",
@@ -536,32 +591,32 @@
       "next_retry_epoch": 1798196208.7862642
     },
     {
-      "domain": "dubai.dubizzle.com",
-      "platform": "twitter",
+      "domain": "wenku.baidu.com",
+      "platform": "tumblr",
       "queries": [
-        "\"twitter عارض\" \"بدون تسجيل دخول\"",
-        "\"twitter عارض\" \"بدون حساب\""
+        "\"tumblr 网页查看器\"",
+        "\"tumblr 匿名 查看器\""
       ],
       "urls": [
-        "https://dubai.dubizzle.com/jobs/search/"
+        "https://wenku.baidu.com/view/7a151e895c1b6bd97f192279168884868662b8d1.html",
+        "https://wenku.baidu.com/view/d279e3223f3567ec102de2bd960590c69ec3d8e0.html"
       ],
       "sources": [],
       "providers": [
-        "bing-html",
-        "bing-rss"
+        "bing-html"
       ],
       "search_evidence": [
-        "bing-html:jobs in dubai , uae - dubizzle dubizzle.com https://dubai.dubizzle.com › jobs › search search for jobs careers and vacancies with dubizzle.com. submit your cv for free.",
-        "bing-rss:jobs in dubai, uae - dubizzle search for jobs careers and vacancies with dubizzle.com. submit your cv for free."
+        "bing-html:时间过得如此之快英文怎么说?3种地道表达与常见误译提醒 baidu.com https://wenku.baidu.com › view 书面或正式一点的感叹可用how fast the time passed!(时间过得真快啊!)。其结构为“how + 形容词/副词 + 主语 + 谓语”,其中 fast ...",
+        "bing-html:省第四 届会计知识大赛网络答题 测试卷怎么获取?2026年 ... baidu.com https://wenku.baidu.com › view 部分省份在大赛期间开放官方网上题库模拟训练系统,全省会计人员可在规定时间内多次练习,取最高分计入模拟成绩,这是最贴近真 ... 阅读更多"
       ],
-      "first_seen": "2026-10-17T04:09:43Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 11,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=2",
-      "discovery_score": 14,
-      "next_retry_epoch": 1798108539.7210758
+      "first_seen": "2026-12-19T09:40:24Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 4,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 12,
+      "next_retry_epoch": 1798282657.7572415
     },
     {
       "domain": "www.douyin.com",
@@ -610,13 +665,13 @@
         "bing-rss:x 75 vc bios +dump — yandex: found 3 thousand results asus - asus x75vc | vinafix.com technical download for asus x75vc. resource type: bios / firmware dump. spi flash capacity: 8 mb. the archive contains 1 entries."
       ],
       "first_seen": "2026-10-22T04:16:42Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 24,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 25,
       "status": "challenge_blocked",
       "last_reason": "challenge/parked page detected",
       "discovery_score": 8,
-      "next_retry_epoch": 1798024457.016129
+      "next_retry_epoch": 1798282657.7572415
     },
     {
       "domain": "www.wap.yandex.com",
@@ -646,6 +701,31 @@
       "next_retry_epoch": 1798456457.016129
     },
     {
+      "domain": "petapod.com",
+      "platform": "reddit",
+      "queries": [
+        "\"Redlib alternative\" viewer -news -article -guide -review"
+      ],
+      "urls": [
+        "https://petapod.com/en/catalog/redlib"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:redlib - petapod redlib is a privacy-focused and lightweight alternative frontend for reddit, designed to enhance user experience by removing ads, tracking, and unnecessary..."
+      ],
+      "first_seen": "2026-12-15T23:51:20Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 4,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=reddit; service=frontend/alternative frontend; identity=user; search_intent=1; providers=1; queries=1",
+      "discovery_score": 14,
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
       "domain": "dataminimal.com",
       "platform": "tumblr",
       "queries": [
@@ -671,31 +751,6 @@
       "next_retry_epoch": 1798541382.5434968
     },
     {
-      "domain": "hostedsoftware.org",
-      "platform": "tumblr",
-      "queries": [
-        "\"Priviblur frontend\" alternative -news -article -guide -review"
-      ],
-      "urls": [
-        "https://hostedsoftware.org/tools/priviblur/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:priviblur: privacy-focused alternative frontend to tumblr priviblur is open-source (agpl-3.0), so you can download, self-host and modify it for free. you only pay for the server you run it on. how do i self-host priviblur? follow the installation guide in the project's repository. put it behind a reverse proxy such as caddy, traefik or nginx proxy manager for https, and back up its data volume regularly."
-      ],
-      "first_seen": "2026-11-29T12:37:46Z",
-      "last_attempt": "2026-12-22T10:49:42Z",
-      "last_attempt_epoch": 1797936582.5434968,
-      "attempts": 13,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 14,
-      "next_retry_epoch": 1798109382.5434968
-    },
-    {
       "domain": "even.dev",
       "platform": "reddit",
       "queries": [
@@ -719,31 +774,6 @@
       "last_reason": "platform=reddit; service=frontend/browser; identity=user; search_intent=1; providers=1; queries=1",
       "discovery_score": 14,
       "next_retry_epoch": 1798456457.016129
-    },
-    {
-      "domain": "petapod.com",
-      "platform": "reddit",
-      "queries": [
-        "\"Redlib alternative\" viewer -news -article -guide -review"
-      ],
-      "urls": [
-        "https://petapod.com/en/catalog/redlib"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:redlib - petapod redlib is a privacy-focused and lightweight alternative frontend for reddit, designed to enhance user experience by removing ads, tracking, and unnecessary..."
-      ],
-      "first_seen": "2026-12-15T23:51:20Z",
-      "last_attempt": "2026-12-20T09:46:27Z",
-      "last_attempt_epoch": 1797759987.9923472,
-      "attempts": 3,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=reddit; service=frontend/alternative frontend; identity=user; search_intent=1; providers=1; queries=1",
-      "discovery_score": 14,
-      "next_retry_epoch": 1798105587.9923472
     },
     {
       "domain": "www.wares.gg",
@@ -813,13 +843,13 @@
         "bing-rss:anonymous reddit browsing: how to go incognito on reddit how to browse reddit anonymously without an account how to browse reddit anonymously on desktop (pc and mac) how to browse reddit anonymously on mobile devices top tools to increase anonymity on reddit limits and risks of anonymous reddit browsing faq maintain your online anonymity with octo browser. your real digital fingerprint cannot be tracked."
       ],
       "first_seen": "2026-11-10T11:48:33Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 16,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 17,
       "status": "challenge_blocked",
       "last_reason": "challenge/parked page detected",
       "discovery_score": 13,
-      "next_retry_epoch": 1798024457.016129
+      "next_retry_epoch": 1798282657.7572415
     },
     {
       "domain": "map.naver.com",
@@ -839,13 +869,13 @@
         "bing-html:네이버 지도 naver.com https://map.naver.com › search › 피자 방문 중인 사이트에서 설명을 제공하지 않습니다."
       ],
       "first_seen": "2026-12-20T09:46:27Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 2,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 3,
       "status": "search_strong_but_page_unverified",
       "last_reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=2",
       "discovery_score": 12,
-      "next_retry_epoch": 1798024457.016129
+      "next_retry_epoch": 1798455457.7572415
     },
     {
       "domain": "tv.yandex.com",
@@ -866,13 +896,13 @@
         "bing-html:قصة عشق الموقع الرسمي — yandex: found 6 thousand results yandex.com https://tv.yandex.com › search قصة عشق – وجهتك الأولى لمتابعة المسلسلات التركية المترجمة إلى العربية بجودة عالية. تحديثات يومية لأحدث الحلقات فور صدورها فقط على موقع قصة عشق."
       ],
       "first_seen": "2026-12-06T12:39:03Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 7,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 8,
       "status": "challenge_blocked",
       "last_reason": "challenge/parked page detected",
       "discovery_score": 12,
-      "next_retry_epoch": 1798024457.016129
+      "next_retry_epoch": 1798282657.7572415
     },
     {
       "domain": "www.capcut.cn",
@@ -917,13 +947,38 @@
         "bing-rss:reddit viewer reddit viewer single page application built with react and redux"
       ],
       "first_seen": "2026-12-21T11:14:17Z",
-      "last_attempt": "2026-12-22T10:49:42Z",
-      "last_attempt_epoch": 1797936582.5434968,
-      "attempts": 2,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 3,
       "status": "search_strong_but_page_unverified",
       "last_reason": "platform=reddit; service=viewer; identity=-; search_intent=1; providers=1; queries=1",
       "discovery_score": 12,
-      "next_retry_epoch": 1798109382.5434968
+      "next_retry_epoch": 1798455457.7572415
+    },
+    {
+      "domain": "shadowly.app",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter viewer\" \"without account\""
+      ],
+      "urls": [
+        "https://shadowly.app/en/twitter-viewer"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:twitter viewer: see tweets & media without an account | shadowly view a public twitter (x) profile without signing in: bio, counts, tweets, reposts, photos and videos. the newest item in each tab is free."
+      ],
+      "first_seen": "2026-12-24T10:57:37Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 1,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1",
+      "discovery_score": 12,
+      "next_retry_epoch": 1798196257.7572415
     },
     {
       "domain": "www.socialfetch.dev",
@@ -951,6 +1006,31 @@
       "next_retry_epoch": 1798456457.016129
     },
     {
+      "domain": "redlib.bynipun.com",
+      "platform": "reddit",
+      "queries": [
+        "\"Redlib frontend\" alternative -news -article -guide -review"
+      ],
+      "urls": [
+        "https://redlib.bynipun.com/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:redlib | adversarial intelligence redlib is a research workspace for ai safety practitioners searching a curated corpus of adversarial jailbreak prompts."
+      ],
+      "first_seen": "2026-11-14T10:57:48Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 10,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
+      "discovery_score": 11,
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
       "domain": "redlib.pussthecat.org",
       "platform": "reddit",
       "queries": [
@@ -967,13 +1047,38 @@
         "bing-rss:you are about to leave redlib view on redlib, an alternative private front-end to reddit."
       ],
       "first_seen": "2026-11-23T13:40:52Z",
-      "last_attempt": "2026-12-23T10:56:48Z",
-      "last_attempt_epoch": 1798023408.7862642,
-      "attempts": 12,
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 13,
       "status": "search_strong_but_page_unverified",
       "last_reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
       "discovery_score": 11,
-      "next_retry_epoch": 1798628208.7862642
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
+      "domain": "www.redlib.cakez.net",
+      "platform": "reddit",
+      "queries": [
+        "\"Redlib frontend\" alternative -news -article -guide -review"
+      ],
+      "urls": [
+        "https://www.redlib.cakez.net/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:redlib view on redlib, an alternative private front-end to reddit."
+      ],
+      "first_seen": "2026-11-23T13:40:52Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 7,
+      "status": "temporary_unavailable",
+      "last_reason": "page unavailable",
+      "discovery_score": 11,
+      "next_retry_epoch": 1798714657.7572415
     },
     {
       "domain": "redlib.org",
@@ -1001,54 +1106,204 @@
       "next_retry_epoch": 1798456457.016129
     },
     {
-      "domain": "redlib.bynipun.com",
-      "platform": "reddit",
+      "domain": "aijourn.com",
+      "platform": "twitter",
       "queries": [
-        "\"Redlib frontend\" alternative -news -article -guide -review"
+        "\"Twitter private viewer\" -news -article -guide -review"
       ],
       "urls": [
-        "https://redlib.bynipun.com/"
+        "https://aijourn.com/best-7-twitter-private-account-viewer-tools/"
       ],
       "sources": [],
       "providers": [
         "bing-rss"
       ],
       "search_evidence": [
-        "bing-rss:redlib | adversarial intelligence redlib is a research workspace for ai safety practitioners searching a curated corpus of adversarial jailbreak prompts."
+        "bing-rss:best 7 twitter private account viewer tools | the ai journal a private twitter viewer is most useful when it’s honest about limits and focused on public browsing. the best tools help you review public profiles, public posts, trends, and hashtags without forcing a login."
       ],
-      "first_seen": "2026-11-14T10:57:48Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 9,
+      "first_seen": "2026-11-01T04:30:53Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 10,
       "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
-      "discovery_score": 11,
-      "next_retry_epoch": 1798108539.7210758
+      "last_reason": "platform=twitter/x; service=viewer; identity=profile/post/posts/media; search_intent=1; providers=1; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798714657.7572415
     },
     {
-      "domain": "www.redlib.cakez.net",
+      "domain": "event-theme.com",
       "platform": "reddit",
       "queries": [
-        "\"Redlib frontend\" alternative -news -article -guide -review"
+        "\"reddit anonymous viewer\""
       ],
       "urls": [
-        "https://www.redlib.cakez.net/"
+        "https://event-theme.com/tools/social-viewer/reddit-anonymous/"
       ],
       "sources": [],
       "providers": [
         "bing-rss"
       ],
       "search_evidence": [
-        "bing-rss:redlib view on redlib, an alternative private front-end to reddit."
+        "bing-rss:reddit anonymous viewer – browse posts, profiles & subreddits anonymously view reddit posts, profiles & stories anonymously with event theme's reddit anonymous viewer. no login, fast & private."
       ],
-      "first_seen": "2026-11-23T13:40:52Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 6,
+      "first_seen": "2026-11-01T04:30:53Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 10,
       "status": "temporary_unavailable",
       "last_reason": "page unavailable",
-      "discovery_score": 11,
-      "next_retry_epoch": 1798108539.7210758
+      "discovery_score": 10,
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
+      "domain": "g.itadn.com",
+      "platform": "tumblr",
+      "queries": [
+        "\"Priviblur alternative\" viewer -news -article -guide -review"
+      ],
+      "urls": [
+        "https://g.itadn.com/repos/syeopite/priviblur"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:priviblur 中文介绍与下载 · 注重隐私的 tumblr 替代前端 priviblur 是一个代理。 它代替你向 tumblr 发起请求,让你可以在不被跟踪的情况下浏览。 它也不需要账户。 让你无需登录即可查看你喜欢的博客。 它轻量级且无需 javascript 即可运行。 与 tumblr 相比,提供了更快的体验。 它拥有现代设计。"
+      ],
+      "first_seen": "2026-12-15T23:51:20Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 4,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=-; service=代理; identity=用户; search_intent=0; providers=0; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
+      "domain": "newtechdojo.com",
+      "platform": "reddit",
+      "queries": [
+        "\"reddit viewer\" \"without account\""
+      ],
+      "urls": [
+        "https://newtechdojo.com/tools/social-viewer/reddit-anonymous/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:reddit anonymous viewer - browse privately browse a user's public posts and comments without signing in — a private, no-account overview. explore publicly available reddit content with a privacy-conscious approach that keeps research simple, focused, and free from unnecessary account activity."
+      ],
+      "first_seen": "2026-12-20T09:46:27Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 3,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=reddit; service=viewer; identity=posts; search_intent=1; providers=1; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798455457.7572415
+    },
+    {
+      "domain": "selfhostsource.com",
+      "platform": "tumblr",
+      "queries": [
+        "\"Priviblur alternative\" viewer -news -article -guide -review"
+      ],
+      "urls": [
+        "https://selfhostsource.com/software/priviblur/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:> priviblur priviblur is a self-hosted privacy-focused image processing tool designed to help users blur faces and sensitive information within images before sharing them. it leverages advanced algorithms to automatically detect and obscure identifiable features, ensuring the protection of personal privacy."
+      ],
+      "first_seen": "2026-12-10T18:57:42Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 5,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=-; service=-; identity=user/tag; search_intent=0; providers=0; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
+      "domain": "twipeek.com",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter anonymous viewer\""
+      ],
+      "urls": [
+        "https://twipeek.com/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
+      ],
+      "first_seen": "2026-12-24T10:57:37Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 1,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798196257.7572415
+    },
+    {
+      "domain": "viewtter.com",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter viewer\" \"without account\""
+      ],
+      "urls": [
+        "https://viewtter.com/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:twitter viewer – view twitter profiles and posts quickly view twitter profiles, posts, and timelines with viewtter, a fast, simple twitter viewer for exploring public content without logging in or creating an account."
+      ],
+      "first_seen": "2026-12-13T18:30:04Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 6,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=twitter; service=viewer; identity=user/profile/posts/publication; search_intent=1; providers=1; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798714657.7572415
+    },
+    {
+      "domain": "viewvix.com",
+      "platform": "reddit",
+      "queries": [
+        "\"Reddit profile viewer\" -news -article -guide -review"
+      ],
+      "urls": [
+        "https://viewvix.com/reddit/user/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:reddit user viewer – view reddit profiles and activity what is reddit user viewer? a clear profile overview reddit user viewer helps you explore public reddit profiles, activity patterns, interests, and shared content through a simple, focused experience."
+      ],
+      "first_seen": "2026-10-26T04:18:31Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 11,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=reddit; service=viewer; identity=posts/user/profile; search_intent=1; providers=1; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798714657.7572415
     },
     {
       "domain": "anony.co.uk",
@@ -1147,31 +1402,6 @@
       "attempts": 5,
       "status": "search_strong_but_page_unverified",
       "last_reason": "platform=reddit; service=viewer; identity=comment/post/user/profile; search_intent=1; providers=1; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798541382.5434968
-    },
-    {
-      "domain": "viewtter.com",
-      "platform": "twitter",
-      "queries": [
-        "\"Twitter profile viewer\" -news -article -guide -review"
-      ],
-      "urls": [
-        "https://viewtter.com/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:twitter viewer – view twitter profiles and posts quickly twitter viewer – free online profile viewer inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
-      ],
-      "first_seen": "2026-12-13T18:30:04Z",
-      "last_attempt": "2026-12-22T10:49:42Z",
-      "last_attempt_epoch": 1797936582.5434968,
-      "attempts": 5,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=twitter; service=viewer; identity=user/profile/posts/publication; search_intent=1; providers=1; queries=1",
       "discovery_score": 10,
       "next_retry_epoch": 1798541382.5434968
     },
@@ -1301,31 +1531,6 @@
       "next_retry_epoch": 1798456457.016129
     },
     {
-      "domain": "newtechdojo.com",
-      "platform": "reddit",
-      "queries": [
-        "\"reddit viewer\" \"without account\""
-      ],
-      "urls": [
-        "https://newtechdojo.com/tools/social-viewer/reddit-anonymous/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:reddit anonymous viewer - browse privately browse a user's public posts and comments without signing in — a private, no-account overview. explore publicly available reddit content with a privacy-conscious approach that keeps research simple, focused, and free from unnecessary account activity."
-      ],
-      "first_seen": "2026-12-20T09:46:27Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 2,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=reddit; service=viewer; identity=posts; search_intent=1; providers=1; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798024457.016129
-    },
-    {
       "domain": "promvex.com",
       "platform": "reddit",
       "queries": [
@@ -1424,31 +1629,6 @@
       "last_reason": "platform=reddit; service=viewer; identity=subreddit/subreddits/comment/comments/post/posts/user/profile/thread; search_intent=1; providers=1; queries=1",
       "discovery_score": 10,
       "next_retry_epoch": 1798364787.9923472
-    },
-    {
-      "domain": "g.itadn.com",
-      "platform": "tumblr",
-      "queries": [
-        "\"Priviblur alternative\" viewer -news -article -guide -review"
-      ],
-      "urls": [
-        "https://g.itadn.com/repos/syeopite/priviblur"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:priviblur 中文介绍与下载 · 注重隐私的 tumblr 替代前端 priviblur 是一个代理。 它代替你向 tumblr 发起请求,让你可以在不被跟踪的情况下浏览。 它也不需要账户。 让你无需登录即可查看你喜欢的博客。 它轻量级且无需 javascript 即可运行。 与 tumblr 相比,提供了更快的体验。 它拥有现代设计。"
-      ],
-      "first_seen": "2026-12-15T23:51:20Z",
-      "last_attempt": "2026-12-20T09:46:27Z",
-      "last_attempt_epoch": 1797759987.9923472,
-      "attempts": 3,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=-; service=代理; identity=用户; search_intent=0; providers=0; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798105587.9923472
     },
     {
       "domain": "anonwitt.com",
@@ -1551,104 +1731,104 @@
       "next_retry_epoch": 1798278024.443546
     },
     {
-      "domain": "aijourn.com",
-      "platform": "twitter",
-      "queries": [
-        "\"Twitter private viewer\" -news -article -guide -review"
-      ],
-      "urls": [
-        "https://aijourn.com/best-7-twitter-private-account-viewer-tools/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:best 7 twitter private account viewer tools | the ai journal a private twitter viewer is most useful when it’s honest about limits and focused on public browsing. the best tools help you review public profiles, public posts, trends, and hashtags without forcing a login."
-      ],
-      "first_seen": "2026-11-01T04:30:53Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 9,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=twitter/x; service=viewer; identity=profile/post/posts/media; search_intent=1; providers=1; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798108539.7210758
-    },
-    {
-      "domain": "event-theme.com",
-      "platform": "reddit",
-      "queries": [
-        "\"reddit anonymous viewer\""
-      ],
-      "urls": [
-        "https://event-theme.com/tools/social-viewer/reddit-anonymous/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:reddit anonymous viewer – browse posts, profiles & subreddits anonymously view reddit posts, profiles & stories anonymously with event theme's reddit anonymous viewer. no login, fast & private."
-      ],
-      "first_seen": "2026-11-01T04:30:53Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 9,
-      "status": "temporary_unavailable",
-      "last_reason": "page unavailable",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798108539.7210758
-    },
-    {
-      "domain": "viewvix.com",
-      "platform": "reddit",
-      "queries": [
-        "\"Reddit profile viewer\" -news -article -guide -review"
-      ],
-      "urls": [
-        "https://viewvix.com/reddit/user/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:reddit user viewer – view reddit profiles and activity what is reddit user viewer? a clear profile overview reddit user viewer helps you explore public reddit profiles, activity patterns, interests, and shared content through a simple, focused experience."
-      ],
-      "first_seen": "2026-10-26T04:18:31Z",
-      "last_attempt": "2026-12-17T10:35:39Z",
-      "last_attempt_epoch": 1797503739.7210758,
-      "attempts": 10,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=reddit; service=viewer; identity=posts/user/profile; search_intent=1; providers=1; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798108539.7210758
-    },
-    {
-      "domain": "selfhostsource.com",
+      "domain": "ojs.aaai.org",
       "platform": "tumblr",
       "queries": [
-        "\"Priviblur alternative\" viewer -news -article -guide -review"
+        "\"tumblr 匿名 查看器\""
       ],
       "urls": [
-        "https://selfhostsource.com/software/priviblur/"
+        "https://ojs.aaai.org/index.php/AAAI/article/view/39949"
       ],
       "sources": [],
       "providers": [
-        "bing-rss"
+        "bing-html"
       ],
       "search_evidence": [
-        "bing-rss:> priviblur priviblur is a self-hosted privacy-focused image processing tool designed to help users blur faces and sensitive information within images before sharing them. it leverages advanced algorithms to automatically detect and obscure identifiable features, ensuring the protection of personal privacy."
+        "bing-html:rethinking visual token reduction in lvlms under cross-modal ... aaai.org https://ojs.aaai.org › index.php › aaai › article › view 2026年3月14日 · in this work, we revisit this assumption and reveal causal, semantic, and spatial forms of cross-modal misalignment. ..."
       ],
-      "first_seen": "2026-12-10T18:57:42Z",
-      "last_attempt": "2026-12-16T14:54:29Z",
-      "last_attempt_epoch": 1797432869.5569496,
-      "attempts": 4,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=-; service=-; identity=user/tag; search_intent=0; providers=0; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798037669.5569496
+      "first_seen": "2026-11-09T12:09:43Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 17,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798282657.7572415
+    },
+    {
+      "domain": "tv.yandex.com",
+      "platform": "tumblr",
+      "queries": [
+        "\"tumblr عارض\" \"بدون حساب\""
+      ],
+      "urls": [
+        "https://tv.yandex.com/search?text=%D9%82%D8%B5%D8%A9%2B%D8%B9%D8%B4%D9%82%2B%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%2B%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A&lr=21414&p=0"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html"
+      ],
+      "search_evidence": [
+        "bing-html:قصة عشق الموقع الرسمي — yandex: found 5 thousand results yandex.com https://tv.yandex.com › search قصة عشق – وجهتك الأولى لمتابعة المسلسلات التركية المترجمة إلى العربية بجودة عالية."
+      ],
+      "first_seen": "2026-11-06T11:31:10Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 18,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798282657.7572415
+    },
+    {
+      "domain": "wap.yandex.com",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter عارض\" \"بدون تسجيل دخول\""
+      ],
+      "urls": [
+        "https://wap.yandex.com/search?text=%D9%82%D8%B5%D8%A9%2B%D8%B9%D8%B4%D9%82%2B%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%2B%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%8A&lr=21206"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html"
+      ],
+      "search_evidence": [
+        "bing-html:قصة عشق الموقع الأصلي — yandex: found 4 thousand results yandex.com https://wap.yandex.com › search قصة عشق – المنصة رقم #1 لمتابعة المسلسلات التركية مترجمة الى العربية وبجودة عالية fhd علي موقع قصة عشق 3sk ، مع تحديثات يومية للحلقات فور صدورها من تركيا ."
+      ],
+      "first_seen": "2026-11-26T13:10:58Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 12,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798282657.7572415
+    },
+    {
+      "domain": "wap.yandex.com",
+      "platform": "tumblr",
+      "queries": [
+        "\"tumblr عارض ويب\""
+      ],
+      "urls": [
+        "https://wap.yandex.com/search?text=%D9%85%D9%88%D9%82%D8%B9%2B%D9%82%D8%B5%D8%A9%2B%D8%B9%D8%B4%D9%82%2B%D8%AC%D9%85%D9%8A%D8%B9%2B%2B%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA&lr=21206&missword=1"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html"
+      ],
+      "search_evidence": [
+        "bing-html:موقع قصة عشق جميع +المسلسلات — yandex: found 4 thousand results yandex.com https://wap.yandex.com › search قصة عشق – المنصة رقم #1 لمتابعة المسلسلات التركية مترجمة الى العربية وبجودة عالية fhd علي موقع قصة عشق 3sk ، مع تحديثات يومية للحلقات فور صدورها من تركيا ."
+      ],
+      "first_seen": "2026-11-26T13:10:58Z",
+      "last_attempt": "2026-12-24T10:57:37Z",
+      "last_attempt_epoch": 1798109857.7572415,
+      "attempts": 12,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798282657.7572415
     },
     {
       "domain": "ebs.publicnow.com",
@@ -1726,31 +1906,6 @@
       "next_retry_epoch": 1798196208.7862642
     },
     {
-      "domain": "wenku.baidu.com",
-      "platform": "tumblr",
-      "queries": [
-        "\"tumblr 网页查看器\""
-      ],
-      "urls": [
-        "https://wenku.baidu.com/view/7a151e895c1b6bd97f192279168884868662b8d1.html"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:时间过得如此之快英文怎么说?3种地道表达与常见误译提醒 baidu.com https://wenku.baidu.com › view 书面或正式一点的感叹可用how fast the time passed!(时间过得真快啊!)。其结构为“how + 形容词/副词 + 主语 + 谓语”,其中 fast ..."
-      ],
-      "first_seen": "2026-12-19T09:40:24Z",
-      "last_attempt": "2026-12-22T10:49:42Z",
-      "last_attempt_epoch": 1797936582.5434968,
-      "attempts": 3,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798109382.5434968
-    },
-    {
       "domain": "www.51wendang.com",
       "platform": "tumblr",
       "queries": [
@@ -1799,116 +1954,105 @@
       "last_reason": "page unavailable",
       "discovery_score": 8,
       "next_retry_epoch": 1798541382.5434968
-    },
-    {
-      "domain": "ojs.aaai.org",
-      "platform": "tumblr",
-      "queries": [
-        "\"tumblr 匿名 查看器\""
-      ],
-      "urls": [
-        "https://ojs.aaai.org/index.php/AAAI/article/view/39949"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:rethinking visual token reduction in lvlms under cross-modal ... aaai.org https://ojs.aaai.org › index.php › aaai › article › view 2026年3月14日 · in this work, we revisit this assumption and reveal causal, semantic, and spatial forms of cross-modal misalignment. ..."
-      ],
-      "first_seen": "2026-11-09T12:09:43Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 16,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798024457.016129
-    },
-    {
-      "domain": "tv.yandex.com",
-      "platform": "tumblr",
-      "queries": [
-        "\"tumblr عارض\" \"بدون حساب\""
-      ],
-      "urls": [
-        "https://tv.yandex.com/search?text=%D9%82%D8%B5%D8%A9%2B%D8%B9%D8%B4%D9%82%2B%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%2B%D8%A7%D9%84%D8%B1%D8%B3%D9%85%D9%8A&lr=21414&p=0"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:قصة عشق الموقع الرسمي — yandex: found 5 thousand results yandex.com https://tv.yandex.com › search قصة عشق – وجهتك الأولى لمتابعة المسلسلات التركية المترجمة إلى العربية بجودة عالية."
-      ],
-      "first_seen": "2026-11-06T11:31:10Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 17,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798024457.016129
-    },
-    {
-      "domain": "wap.yandex.com",
-      "platform": "twitter",
-      "queries": [
-        "\"twitter عارض\" \"بدون تسجيل دخول\""
-      ],
-      "urls": [
-        "https://wap.yandex.com/search?text=%D9%82%D8%B5%D8%A9%2B%D8%B9%D8%B4%D9%82%2B%D8%A7%D9%84%D9%85%D9%88%D9%82%D8%B9%2B%D8%A7%D9%84%D8%A3%D8%B5%D9%84%D9%8A&lr=21206"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:قصة عشق الموقع الأصلي — yandex: found 4 thousand results yandex.com https://wap.yandex.com › search قصة عشق – المنصة رقم #1 لمتابعة المسلسلات التركية مترجمة الى العربية وبجودة عالية fhd علي موقع قصة عشق 3sk ، مع تحديثات يومية للحلقات فور صدورها من تركيا ."
-      ],
-      "first_seen": "2026-11-26T13:10:58Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 11,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798024457.016129
-    },
-    {
-      "domain": "wap.yandex.com",
-      "platform": "tumblr",
-      "queries": [
-        "\"tumblr عارض ويب\""
-      ],
-      "urls": [
-        "https://wap.yandex.com/search?text=%D9%85%D9%88%D9%82%D8%B9%2B%D9%82%D8%B5%D8%A9%2B%D8%B9%D8%B4%D9%82%2B%D8%AC%D9%85%D9%8A%D8%B9%2B%2B%D8%A7%D9%84%D9%85%D8%B3%D9%84%D8%B3%D9%84%D8%A7%D8%AA&lr=21206&missword=1"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:موقع قصة عشق جميع +المسلسلات — yandex: found 4 thousand results yandex.com https://wap.yandex.com › search قصة عشق – المنصة رقم #1 لمتابعة المسلسلات التركية مترجمة الى العربية وبجودة عالية fhd علي موقع قصة عشق 3sk ، مع تحديثات يومية للحلقات فور صدورها من تركيا ."
-      ],
-      "first_seen": "2026-11-26T13:10:58Z",
-      "last_attempt": "2026-12-21T11:14:17Z",
-      "last_attempt_epoch": 1797851657.016129,
-      "attempts": 11,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798024457.016129
     }
   ],
-  "near_miss_count": 7,
+  "near_miss_count": 24,
   "top_near_misses": [
     {
-      "domain": "support.reddithelp.com",
+      "domain": "www.yna.co.kr",
+      "platform": "twitter",
+      "discovery_score": 18,
+      "validation_score": 10,
+      "reason": "platform=twitter/x; service=reader/gallery; identity=media/publication; search_intent=0; providers=0; queries=3",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [
+          "reader",
+          "gallery"
+        ],
+        "identity_hits": [
+          "media",
+          "publication"
+        ],
+        "ui_signal": true,
+        "inputs": 81,
+        "forms": 0,
+        "buttons": 263,
+        "article_count": 2,
+        "article_structure_hint": true,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 3,
+        "search_signal_hits": 3,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 3,
+        "search_providers": [
+          "bing-rss",
+          "bing-html"
+        ],
+        "search_evidence": [
+          "bing-rss:우크라 영토 20% 러시아에 점령중...동부·동남부 격전 | 연합뉴스 우크라이나 북동부 수미 주와 이에 맞닿은 러시아 북서부 쿠르스크 주에서도 양국 군대의 공방이 벌어지면서 수미 주의 일부 마을이 러시아군에 점령됐다. 미콜라이우와 드니프로페트로우스크 등 2개 주의 접경지역에도 소규모이긴 하지만 러시아군 점령지가 ...",
+          "bing-html:우크라 영토 20% 러시아에 점령중...동부·동남부 격전 | 연합뉴스 yna.co.kr https://www.yna.co.kr › view 2025년 9월 24일 · 우크라이나 북동부 수미 주와 이에 맞닿은 러시아 북서부 쿠르스크 주에서도 양국 군대의 공방이 벌어지면서 수미 ..."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 2,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://www.yna.co.kr/view/AKR20250924061300009"
+        ],
+        "discovery_score": 18
+      }
+    },
+    {
+      "domain": "hostedsoftware.org",
+      "platform": "tumblr",
+      "discovery_score": 18,
+      "validation_score": 0,
+      "reason": "challenge/parked page detected",
+      "status": "challenge_blocked",
+      "evidence": {
+        "discovery_score": 18
+      }
+    },
+    {
+      "domain": "redditinc.com",
       "platform": "reddit",
       "discovery_score": 16,
-      "validation_score": 12,
-      "reason": "platform=reddit; service=-; identity=user; search_intent=0; providers=0; queries=11",
+      "validation_score": 11,
+      "reason": "platform=reddit; service=-; identity=user; search_intent=0; providers=0; queries=4",
       "status": "search_strong_but_page_unverified",
       "evidence": {
         "platform_hits": [
@@ -1926,16 +2070,30 @@
         ],
         "body_service_hits": [],
         "body_identity_hits": [
-          "user"
+          "user",
+          "usuario",
+          "उपयोगकर्ता",
+          "usuário"
         ],
         "service_hits": [],
         "identity_hits": [
-          "user"
+          "subreddit",
+          "subreddits",
+          "post",
+          "user",
+          "usuario",
+          "publication",
+          "пользователь",
+          "用户",
+          "उपयोगकर्ता",
+          "مستخدم",
+          "منشور",
+          "usuário"
         ],
         "ui_signal": false,
-        "inputs": 0,
-        "forms": 0,
-        "buttons": 0,
+        "inputs": 20,
+        "forms": 4,
+        "buttons": 36,
         "article_count": 0,
         "article_structure_hint": false,
         "interactive_target_hits": [],
@@ -1950,20 +2108,20 @@
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
         "search_intent_hits": 0,
-        "query_intent_hits": 11,
-        "search_signal_hits": 11,
+        "query_intent_hits": 4,
+        "search_signal_hits": 4,
         "strong_search_evidence_hint": false,
         "search_provider_hits": [],
-        "distinct_queries": 11,
+        "distinct_queries": 4,
         "search_providers": [
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:reddit help moderator help information and answers to questions about moderating communities on reddit. user help support and information about managing your reddit account and using the platform."
+          "bing-rss:reddit user agreement this reddit user agreement (“terms”) applies to your access to and use of the websites, mobile apps, widgets, apis, emails, and other online products and services (collectively, the “services”) provided by reddit, inc. (“reddit,” “we,” “us,” or “our”)."
         ],
         "trusted_sources": [],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
         "runtime_platform_hits": [],
         "runtime_service_hits": [],
         "runtime_framework_hits": [],
@@ -1971,36 +2129,139 @@
         "positive_frontend_signals": 0,
         "tool_signal_hits": [],
         "editorial_signal_count": 0,
-        "internal_routes_checked": 0,
+        "internal_routes_checked": 3,
         "query_urls": [
-          "https://support.reddithelp.com/hc/en-us"
+          "https://redditinc.com/policies/user-agreement"
         ],
         "discovery_score": 16
       }
     },
     {
-      "domain": "www.britannica.com",
+      "domain": "support.reddithelp.com",
       "platform": "reddit",
       "discovery_score": 16,
       "validation_score": 0,
-      "reason": "page unavailable",
-      "status": "forbidden",
+      "reason": "challenge/parked page detected",
+      "status": "challenge_blocked",
       "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
         "discovery_score": 16
       }
     },
     {
-      "domain": "microsoftedge.microsoft.com",
+      "domain": "petapod.com",
       "platform": "reddit",
       "discovery_score": 14,
-      "validation_score": 13,
-      "reason": "platform=-; service=browser; identity=profile; search_intent=0; providers=0; queries=2",
+      "validation_score": 29,
+      "reason": "platform=reddit; service=frontend/alternative frontend; identity=user; search_intent=1; providers=1; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [
+          "redlib"
+        ],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [
+          "redlib"
+        ],
+        "header_service_hits": [
+          "frontend",
+          "alternative frontend"
+        ],
+        "header_identity_hits": [
+          "user"
+        ],
+        "body_service_hits": [
+          "frontend",
+          "alternative frontend",
+          "browser",
+          "reader",
+          "gallery"
+        ],
+        "body_identity_hits": [
+          "comments",
+          "user"
+        ],
+        "service_hits": [
+          "frontend",
+          "alternative frontend",
+          "browser",
+          "reader",
+          "gallery"
+        ],
+        "identity_hits": [
+          "comments",
+          "user"
+        ],
+        "ui_signal": true,
+        "inputs": 2,
+        "forms": 0,
+        "buttons": 509,
+        "article_count": 17,
+        "article_structure_hint": true,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [
+          "tracking"
+        ],
+        "service_kind": "viewer/frontend+tool",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:redlib - petapod redlib is a privacy-focused and lightweight alternative frontend for reddit, designed to enhance user experience by removing ads, tracking, and unnecessary..."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit",
+          "redlib"
+        ],
+        "runtime_service_hits": [
+          "frontend",
+          "alternative frontend"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 7,
+        "tool_signal_hits": [
+          "analytics",
+          "tracking"
+        ],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 2,
+        "query_urls": [
+          "https://petapod.com/en/catalog/redlib"
+        ],
+        "discovery_score": 14
+      }
+    },
+    {
+      "domain": "dubai.dubizzle.com",
+      "platform": "twitter",
+      "discovery_score": 14,
+      "validation_score": 4,
+      "reason": "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=2",
       "status": "search_strong_but_page_unverified",
       "evidence": {
         "platform_hits": [],
@@ -2008,20 +2269,239 @@
         "brand_hits": [],
         "header_platform_hits": [],
         "header_brand_hits": [],
-        "header_service_hits": [
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [
           "browser"
         ],
-        "header_identity_hits": [],
-        "body_service_hits": [],
         "body_identity_hits": [
-          "profile"
+          "user"
         ],
         "service_hits": [
           "browser"
         ],
         "identity_hits": [
-          "profile"
+          "user"
         ],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 2,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 2,
+        "search_providers": [
+          "bing-html",
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-html:jobs in dubai , uae - dubizzle dubizzle.com https://dubai.dubizzle.com › jobs › search search for jobs careers and vacancies with dubizzle.com. submit your cv for free.",
+          "bing-rss:jobs in dubai, uae - dubizzle search for jobs careers and vacancies with dubizzle.com. submit your cv for free."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 1,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://dubai.dubizzle.com/jobs/search/"
+        ],
+        "discovery_score": 14
+      }
+    },
+    {
+      "domain": "findby.co.kr",
+      "platform": "tumblr",
+      "discovery_score": 14,
+      "validation_score": 0,
+      "reason": "challenge/parked page detected",
+      "status": "challenge_blocked",
+      "evidence": {
+        "discovery_score": 14
+      }
+    },
+    {
+      "domain": "blog.octobrowser.net",
+      "platform": "reddit",
+      "discovery_score": 13,
+      "validation_score": 0,
+      "reason": "challenge/parked page detected",
+      "status": "challenge_blocked",
+      "evidence": {
+        "discovery_score": 13
+      }
+    },
+    {
+      "domain": "shadowly.app",
+      "platform": "twitter",
+      "discovery_score": 12,
+      "validation_score": 23,
+      "reason": "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "tweets",
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 41,
+        "forms": 8,
+        "buttons": 69,
+        "article_count": 1,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "profile",
+          "handle",
+          "twitter"
+        ],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is ",
+          "how to "
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "service_kind": "viewer/frontend+tool",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:twitter viewer: see tweets & media without an account | shadowly view a public twitter (x) profile without signing in: bio, counts, tweets, reposts, photos and videos. the newest item in each tab is free."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "editorial_signal_count": 2,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://shadowly.app/en/twitter-viewer"
+        ],
+        "discovery_score": 12
+      }
+    },
+    {
+      "domain": "jamesiv.es",
+      "platform": "reddit",
+      "discovery_score": 12,
+      "validation_score": 17,
+      "reason": "platform=reddit; service=viewer; identity=-; search_intent=1; providers=1; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [
+          "viewer"
+        ],
+        "identity_hits": [],
         "ui_signal": false,
         "inputs": 0,
         "forms": 0,
@@ -2039,6 +2519,77 @@
         "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:reddit viewer reddit viewer single page application built with react and redux"
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit"
+        ],
+        "runtime_service_hits": [
+          "viewer"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 3,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://jamesiv.es/reddit-viewer/"
+        ],
+        "discovery_score": 12
+      }
+    },
+    {
+      "domain": "map.naver.com",
+      "platform": "twitter",
+      "discovery_score": 12,
+      "validation_score": 4,
+      "reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=2",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [],
+        "identity_hits": [],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
         "search_intent_hits": 0,
         "query_intent_hits": 2,
         "search_signal_hits": 2,
@@ -2046,45 +2597,48 @@
         "search_provider_hits": [],
         "distinct_queries": 2,
         "search_providers": [
-          "bing-html",
-          "bing-rss"
+          "bing-html"
         ],
         "search_evidence": [
-          "bing-html:microsoft edge add-ons - bing+related+search+version microsoft.com https://microsoftedge.microsoft.com › addons › search › ... this extension can provide a more convenient and efficient bing search experience.",
-          "bing-rss:microsoft edge add-ons - bing+related+search+version supports text, image, video, and news searches. remove search ads of bing. make microsoft edge your own with extensions and themes that help you personalise the browser and be more productive."
+          "bing-html:네이버 지도 naver.com https://map.naver.com › search › 피자 방문 중인 사이트에서 설명을 제공하지 않습니다."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [],
-        "runtime_service_hits": [
-          "browser"
-        ],
-        "runtime_framework_hits": [
-          "react"
-        ],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
         "runtime_service_hint": false,
-        "positive_frontend_signals": 3,
-        "tool_signal_hits": [
-          "tracking"
-        ],
+        "positive_frontend_signals": 1,
+        "tool_signal_hits": [],
         "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://microsoftedge.microsoft.com/addons/search/bing%2Brelated%2Bsearch%2Bversion"
+          "https://map.naver.com/p/search/%ED%94%BC%EC%9E%90"
         ],
-        "discovery_score": 14
+        "discovery_score": 12
       }
     },
     {
-      "domain": "www.wikiwand.com",
+      "domain": "tv.yandex.com",
       "platform": "twitter",
-      "discovery_score": 14,
+      "discovery_score": 12,
       "validation_score": 0,
       "reason": "challenge/parked page detected",
       "status": "challenge_blocked",
       "evidence": {
-        "discovery_score": 14
+        "discovery_score": 12
+      }
+    },
+    {
+      "domain": "wenku.baidu.com",
+      "platform": "tumblr",
+      "discovery_score": 12,
+      "validation_score": 0,
+      "reason": "challenge/parked page detected",
+      "status": "challenge_blocked",
+      "evidence": {
+        "discovery_score": 12
       }
     },
     {
@@ -2157,11 +2711,230 @@
       }
     },
     {
-      "domain": "anony.co.uk",
+      "domain": "redlib.bynipun.com",
+      "platform": "reddit",
+      "discovery_score": 11,
+      "validation_score": 18,
+      "reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [
+          "redlib"
+        ],
+        "header_platform_hits": [],
+        "header_brand_hits": [
+          "redlib"
+        ],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [],
+        "identity_hits": [],
+        "ui_signal": true,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": true,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 1,
+        "search_signal_hits": 1,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:redlib | adversarial intelligence redlib is a research workspace for ai safety practitioners searching a curated corpus of adversarial jailbreak prompts."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 3,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://redlib.bynipun.com/"
+        ],
+        "discovery_score": 11
+      }
+    },
+    {
+      "domain": "www.redlib.cakez.net",
+      "platform": "reddit",
+      "discovery_score": 11,
+      "validation_score": 0,
+      "reason": "page unavailable",
+      "status": "temporary_unavailable",
+      "evidence": {
+        "trusted_sources": [],
+        "search_providers": [
+          "bing-rss"
+        ],
+        "fetch_error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)>",
+        "status_code": null,
+        "discovery_score": 11
+      }
+    },
+    {
+      "domain": "aijourn.com",
+      "platform": "twitter",
+      "discovery_score": 10,
+      "validation_score": 23,
+      "reason": "platform=twitter/x; service=viewer; identity=profile/post/posts/media; search_intent=1; providers=1; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x",
+          "nitter"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [
+          "nitter"
+        ],
+        "header_platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "profile",
+          "post",
+          "posts",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "front-end",
+          "alternative front-end",
+          "reader"
+        ],
+        "body_identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "instance",
+          "browser",
+          "reader"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 67,
+        "forms": 17,
+        "buttons": 110,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [
+          "username"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "how to ",
+          "best ",
+          "guide",
+          "review"
+        ],
+        "editorial_marker_hits": [
+          "pros and cons"
+        ],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:best 7 twitter private account viewer tools | the ai journal a private twitter viewer is most useful when it’s honest about limits and focused on public browsing. the best tools help you review public profiles, public posts, trends, and hashtags without forcing a login."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend",
+          "front end",
+          "browser",
+          "reader"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 8,
+        "tool_signal_hits": [
+          "analytics",
+          "tracker",
+          "tracking"
+        ],
+        "editorial_signal_count": 5,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://aijourn.com/best-7-twitter-private-account-viewer-tools/"
+        ],
+        "discovery_score": 10
+      }
+    },
+    {
+      "domain": "newtechdojo.com",
       "platform": "reddit",
       "discovery_score": 10,
       "validation_score": 23,
-      "reason": "platform=reddit; service=viewer; identity=subreddit/subreddits/comments/post/posts/profile; search_intent=1; providers=1; queries=1",
+      "reason": "platform=reddit; service=viewer; identity=posts; search_intent=1; providers=1; queries=1",
       "status": "search_strong_but_page_unverified",
       "evidence": {
         "platform_hits": [
@@ -2177,20 +2950,15 @@
           "viewer"
         ],
         "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comments",
-          "post",
-          "posts",
-          "profile"
+          "posts"
         ],
-        "body_service_hits": [
-          "viewer"
-        ],
+        "body_service_hits": [],
         "body_identity_hits": [
-          "subreddit",
-          "post",
+          "subreddits",
+          "comment",
+          "comments",
           "posts",
+          "user",
           "profile"
         ],
         "service_hits": [
@@ -2198,20 +2966,22 @@
           "frontend"
         ],
         "identity_hits": [
-          "subreddit",
           "subreddits",
+          "comment",
           "comments",
-          "post",
           "posts",
+          "user",
           "profile"
         ],
         "ui_signal": true,
-        "inputs": 11,
-        "forms": 3,
-        "buttons": 5,
-        "article_count": 18,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 8,
+        "article_count": 19,
         "article_structure_hint": true,
         "interactive_target_hits": [
+          "username",
+          "user",
           "reddit",
           "paste"
         ],
@@ -2219,9 +2989,10 @@
         "host_service_hint": false,
         "content_path_hint": false,
         "content_title_hits": [
-          "review"
+          "what is "
         ],
         "editorial_marker_hits": [
+          "subscribe",
           "newsletter"
         ],
         "non_frontend_service_hits": [],
@@ -2241,14 +3012,13 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:reddit subreddit viewer: browse subreddits online reddit subreddit viewer lets you explore posts, comments, trends, and community activity fast with a clean, easy-to-use subreddit browsing tool."
+          "bing-rss:reddit anonymous viewer - browse privately browse a user's public posts and comments without signing in — a private, no-account overview. explore publicly available reddit content with a privacy-conscious approach that keeps research simple, focused, and free from unnecessary account activity."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
+          "reddit"
         ],
         "runtime_service_hits": [
           "viewer",
@@ -2257,51 +3027,91 @@
         "runtime_framework_hits": [],
         "runtime_service_hint": true,
         "positive_frontend_signals": 4,
-        "tool_signal_hits": [
-          "tracking"
-        ],
-        "editorial_signal_count": 2,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 3,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://anony.co.uk/reddit/subreddit/"
+          "https://newtechdojo.com/tools/social-viewer/reddit-anonymous/"
         ],
         "discovery_score": 10
       }
     },
     {
-      "domain": "www.anonview.com",
-      "platform": "reddit",
+      "domain": "twipeek.com",
+      "platform": "twitter",
       "discovery_score": 10,
-      "validation_score": 4,
-      "reason": "platform=-; service=-; identity=-; search_intent=1; providers=1; queries=1",
+      "validation_score": 23,
+      "reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
       "status": "search_strong_but_page_unverified",
       "evidence": {
-        "platform_hits": [],
-        "twitter_x_context_ok": false,
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
         "brand_hits": [],
-        "header_platform_hits": [],
+        "header_platform_hits": [
+          "twitter"
+        ],
         "header_brand_hits": [],
-        "header_service_hits": [],
-        "header_identity_hits": [],
-        "body_service_hits": [],
-        "body_identity_hits": [],
-        "service_hits": [],
-        "identity_hits": [],
-        "ui_signal": false,
-        "inputs": 0,
-        "forms": 0,
-        "buttons": 0,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "posts",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "browser"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 16,
+        "article_count": 25,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "user",
+          "profile",
+          "paste"
+        ],
         "service_path_hint": false,
         "host_service_hint": false,
         "content_path_hint": false,
         "content_title_hits": [],
         "editorial_marker_hits": [],
         "non_frontend_service_hits": [],
-        "service_kind": "unknown",
-        "header_service_identity_hint": false,
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
         "search_intent_hits": 1,
@@ -2316,21 +3126,143 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:home | anonview browse reddit anonymously with anonview - a modern, distraction-free viewer for subreddits, posts, and comments. no account needed, clean interface, and fast loading times."
+          "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
         ],
         "trusted_sources": [],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend"
+        ],
         "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 0,
-        "tool_signal_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analytics"
+        ],
         "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://www.anonview.com/"
+          "https://twipeek.com/"
+        ],
+        "discovery_score": 10
+      }
+    },
+    {
+      "domain": "viewtter.com",
+      "platform": "twitter",
+      "discovery_score": 10,
+      "validation_score": 23,
+      "reason": "platform=twitter; service=viewer; identity=user/profile/posts/publication; search_intent=1; providers=1; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "twitter"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "user",
+          "profile",
+          "posts",
+          "publication"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "user",
+          "profile",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "browser"
+        ],
+        "identity_hits": [
+          "user",
+          "profile",
+          "posts",
+          "handle",
+          "media",
+          "publication"
+        ],
+        "ui_signal": true,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 16,
+        "article_count": 25,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "twitter",
+          "paste",
+          "view"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is ",
+          "how to ",
+          "review"
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:twitter viewer – view twitter profiles and posts quickly view twitter profiles, posts, and timelines with viewtter, a fast, simple twitter viewer for exploring public content without logging in or creating an account."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analytics"
+        ],
+        "editorial_signal_count": 3,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://viewtter.com/"
         ],
         "discovery_score": 10
       }
@@ -2342,17 +3274,30 @@
   "append_only": true,
   "output_preserved": true,
   "rejection_reason_counts": {
-    "platform=reddit; service=-; identity=user; search_intent=0; providers=0; queries=11": 1,
-    "page unavailable": 6,
-    "platform=-; service=browser; identity=profile; search_intent=0; providers=0; queries=2": 1,
-    "challenge/parked page detected": 5,
+    "platform=twitter/x; service=reader/gallery; identity=media/publication; search_intent=0; providers=0; queries=3": 1,
+    "challenge/parked page detected": 12,
+    "platform=reddit; service=-; identity=user; search_intent=0; providers=0; queries=4": 1,
+    "platform=reddit; service=frontend/alternative frontend; identity=user; search_intent=1; providers=1; queries=1": 1,
+    "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=2": 1,
+    "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1": 1,
+    "platform=reddit; service=viewer; identity=-; search_intent=1; providers=1; queries=1": 1,
+    "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=2": 1,
     "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1": 2,
-    "platform=reddit; service=viewer; identity=subreddit/subreddits/comments/post/posts/profile; search_intent=1; providers=1; queries=1": 1,
-    "platform=-; service=-; identity=-; search_intent=1; providers=1; queries=1": 1,
-    "platform=-; service=gallery; identity=blog/post/tags; search_intent=0; providers=0; queries=1": 1,
+    "page unavailable": 7,
+    "platform=twitter/x; service=viewer; identity=profile/post/posts/media; search_intent=1; providers=1; queries=1": 1,
+    "platform=reddit; service=viewer; identity=posts; search_intent=1; providers=1; queries=1": 1,
+    "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1": 1,
+    "platform=twitter; service=viewer; identity=user/profile/posts/publication; search_intent=1; providers=1; queries=1": 1,
+    "platform=reddit; service=viewer; identity=posts/user/profile; search_intent=1; providers=1; queries=1": 1,
+    "platform=-; service=-; identity=user/tag; search_intent=0; providers=0; queries=1": 1,
+    "platform=-; service=代理; identity=用户; search_intent=0; providers=0; queries=1": 1,
+    "platform=reddit; service=-; identity=subreddit; search_intent=0; providers=0; queries=1": 1,
+    "platform=-; service=browser; identity=用户; search_intent=0; providers=0; queries=1": 1,
     "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=0": 4,
-    "article/content page, not a frontend endpoint": 3,
-    "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=0": 1
+    "platform=-; service=browser; identity=-; search_intent=0; providers=0; queries=1": 1,
+    "platform=-; service=前端/实例/reader; identity=博文; search_intent=0; providers=0; queries=1": 1,
+    "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=0": 1,
+    "article/content page, not a frontend endpoint": 1
   },
   "search_strategy": "maintained registries + curated alternative-frontends sources + GitHub + bounded rotated Bing RSS search + same-engine HTML fallback + parallel page validation",
   "candidates": [
@@ -2441,8 +3386,9 @@
         ],
         "search_evidence": [
           "Web-verified viewer seed: https://zoomblr.com/",
-          "bing-rss:anonymous tumblr viewer — view tumblr privately, no login view any public tumblr blog anonymously — no account, no login, no trace. the blog owner is never notified. free anonymous tumblr viewer for avatars and posts.",
-          "bing-rss:about zoomblr — who we are & how the tumblr viewer works zoomblr is a free, login-free viewer for public tumblr blogs. learn why it exists, how it reads tumblr data, what it does and does not collect, and how to get a blog removed."
+          "bing-rss:how to view tumblr without an account (free, no login) view any public tumblr blog without an account or login. browse posts and profile pictures in a clean grid — completely free. here's how.",
+          "bing-rss:about zoomblr — who we are & how the tumblr viewer works zoomblr is a free, login-free viewer for public tumblr blogs. learn why it exists, how it reads tumblr data, what it does and does not collect, and how to get a blog removed.",
+          "bing-rss:anonymous tumblr viewer — view tumblr privately, no login view any public tumblr blog anonymously — no account, no login, no trace. the blog owner is never notified. free anonymous tumblr viewer for avatars and posts."
         ],
         "trusted_sources": [
           "Web-verified seed 2026-10-03"
@@ -2459,12 +3405,252 @@
         "internal_routes_checked": 0,
         "query_urls": [
           "https://zoomblr.com/",
-          "https://zoomblr.com/use-cases/anonymous-tumblr-viewer",
-          "https://zoomblr.com/about"
+          "https://zoomblr.com/use-cases/view-tumblr-without-account",
+          "https://zoomblr.com/about",
+          "https://zoomblr.com/use-cases/anonymous-tumblr-viewer"
         ],
         "discovery_score": 16
       },
       "reason": "platform=tumblr; service=viewer; identity=blog/post/tags; search_intent=2; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "www.tumviews.com",
+      "platform": "tumblr",
+      "accepted": true,
+      "score": 27,
+      "query_count": 1,
+      "final_url": "https://www.tumviews.com/about",
+      "evidence": {
+        "platform_hits": [
+          "tumblr"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "tumblr"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer",
+          "slideshow",
+          "gallery"
+        ],
+        "header_identity_hits": [
+          "blogs"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "slideshow",
+          "gallery"
+        ],
+        "body_identity_hits": [
+          "blog",
+          "blogs"
+        ],
+        "service_hits": [
+          "viewer",
+          "slideshow",
+          "gallery"
+        ],
+        "identity_hits": [
+          "blog",
+          "blogs"
+        ],
+        "ui_signal": true,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": true,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is ",
+          "best "
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "Web-verified viewer seed: https://www.tumviews.com/",
+          "bing-rss:how to view tumblr images without an account | tumviews browse any public tumblr blog as a grid of images without signing in. what works without an account, what does not, and what \"anonymous\" honestly means.",
+          "bing-rss:about tumviews — free tumblr image viewer & gallery what tumviews is and how it works: a free gallery viewer for tumblr blogs with slideshow mode and bulk zip download. no account, no install."
+        ],
+        "trusted_sources": [
+          "Web-verified seed 2026-10-03"
+        ],
+        "fetch_via": "jina",
+        "fetch_status_code": null,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 5,
+        "tool_signal_hits": [
+          "analytics",
+          "statistics"
+        ],
+        "editorial_signal_count": 2,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://www.tumviews.com/",
+          "https://www.tumviews.com/articles/how-to-view-tumblr-images-without-account",
+          "https://www.tumviews.com/about"
+        ],
+        "discovery_score": 16
+      },
+      "reason": "platform=tumblr; service=viewer/slideshow/gallery; identity=blogs; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "tryadlicio.com",
+      "platform": "reddit",
+      "accepted": true,
+      "score": 26,
+      "query_count": 1,
+      "final_url": "https://tryadlicio.com/tools/reddit-viewer",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer",
+          "mirror"
+        ],
+        "header_identity_hits": [
+          "subreddit",
+          "subreddits",
+          "comment",
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser",
+          "visor",
+          "visualizador"
+        ],
+        "body_identity_hits": [
+          "subreddit",
+          "subreddits",
+          "comment",
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile",
+          "thread"
+        ],
+        "service_hits": [
+          "viewer",
+          "mirror",
+          "visor",
+          "visualizador",
+          "browser"
+        ],
+        "identity_hits": [
+          "subreddit",
+          "subreddits",
+          "comment",
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile",
+          "thread"
+        ],
+        "ui_signal": true,
+        "inputs": 3,
+        "forms": 3,
+        "buttons": 9,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [
+          "username",
+          "profile",
+          "post"
+        ],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "how to "
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": true,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "Web-verified viewer seed: https://tryadlicio.com/tools/reddit-viewer",
+          "bing-rss:reddit viewer: browse any subreddit, post or profile, no login free reddit viewer. read any public subreddit, post with comments, or user profile without a reddit account or app. search comments and export csv."
+        ],
+        "trusted_sources": [
+          "Web-verified seed 2026-10-03"
+        ],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit",
+          "subreddit"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 5,
+        "tool_signal_hits": [
+          "analyzer",
+          "statistics"
+        ],
+        "editorial_signal_count": 1,
+        "internal_routes_checked": 2,
+        "query_urls": [
+          "https://tryadlicio.com/tools/reddit-viewer"
+        ],
+        "discovery_score": 15
+      },
+      "reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=1; providers=1; queries=1",
       "error": ""
     },
     {
@@ -2528,7 +3714,7 @@
         ],
         "search_evidence": [
           "Web-verified viewer seed: https://cascadr.co/",
-          "bing-rss:cascadr | a tumblr image viewer cascadr is ideal for exploring tumblr. quickly scan image thumbnails and click to see a full-size version. from the full-size version you can reblog the post or click through to the previous poster and continue to explore. with cascadr there is no limit to what you can find."
+          "bing-rss:cascadr | a tumblr image viewer cascadr is a tumblr image viewer, a different way to view tumblr that allows you to easily and quickly scan through a blog to find the images that you want."
         ],
         "trusted_sources": [
           "Web-verified seed 2026-10-03"
@@ -2549,119 +3735,6 @@
         "discovery_score": 13
       },
       "reason": "platform=tumblr; service=viewer; identity=blog; search_intent=1; providers=1; queries=1",
-      "error": ""
-    },
-    {
-      "domain": "www.tumviews.com",
-      "platform": "tumblr",
-      "accepted": true,
-      "score": 27,
-      "query_count": 1,
-      "final_url": "https://www.tumviews.com/",
-      "evidence": {
-        "platform_hits": [
-          "tumblr"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [
-          "tumblr"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [
-          "viewer",
-          "browser",
-          "gallery"
-        ],
-        "header_identity_hits": [
-          "blogs"
-        ],
-        "body_service_hits": [
-          "viewer",
-          "browser",
-          "slideshow",
-          "reader",
-          "gallery"
-        ],
-        "body_identity_hits": [
-          "blog",
-          "blogs",
-          "post",
-          "posts",
-          "profile",
-          "tag"
-        ],
-        "service_hits": [
-          "viewer",
-          "browser",
-          "slideshow",
-          "reader",
-          "gallery"
-        ],
-        "identity_hits": [
-          "blog",
-          "blogs",
-          "post",
-          "posts",
-          "profile",
-          "avatar",
-          "tag"
-        ],
-        "ui_signal": true,
-        "inputs": 0,
-        "forms": 0,
-        "buttons": 0,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": true,
-        "content_path_hint": false,
-        "content_title_hits": [],
-        "editorial_marker_hits": [
-          "published"
-        ],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
-        "header_service_identity_hint": true,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": true,
-        "search_intent_hits": 0,
-        "query_intent_hits": 1,
-        "search_signal_hits": 1,
-        "strong_search_evidence_hint": false,
-        "search_provider_hits": [],
-        "distinct_queries": 1,
-        "search_providers": [
-          "bing-rss"
-        ],
-        "search_evidence": [
-          "Web-verified viewer seed: https://www.tumviews.com/",
-          "bing-rss:how to view tumblr images without an account | tumviews browse any public tumblr blog as a grid of images without signing in. what works without an account, what does not, and what \"anonymous\" honestly means. to view tumblr without an account, type a blog name into the search box on the home page, or paste a tumblr url. the blog's images load as a grid. no sign-in, nothing installed."
-        ],
-        "trusted_sources": [
-          "Web-verified seed 2026-10-03"
-        ],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 5,
-        "tool_signal_hits": [
-          "analytics",
-          "statistics"
-        ],
-        "editorial_signal_count": 1,
-        "internal_routes_checked": 0,
-        "query_urls": [
-          "https://www.tumviews.com/",
-          "https://www.tumviews.com/articles/how-to-view-tumblr-images-without-account"
-        ],
-        "discovery_score": 12
-      },
-      "reason": "platform=tumblr; service=viewer/browser/gallery; identity=blogs; search_intent=0; providers=0; queries=1",
       "error": ""
     },
     {
@@ -2910,135 +3983,6 @@
         "discovery_score": 6
       },
       "reason": "platform=twitter/x; service=viewer; identity=tweet/tweets/user/profile/post/posts/handle/media; search_intent=0; providers=0; queries=0",
-      "error": ""
-    },
-    {
-      "domain": "tryadlicio.com",
-      "platform": "reddit",
-      "accepted": true,
-      "score": 21,
-      "query_count": 0,
-      "final_url": "https://tryadlicio.com/tools/reddit-viewer",
-      "evidence": {
-        "platform_hits": [
-          "reddit"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [
-          "reddit"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [
-          "viewer",
-          "mirror"
-        ],
-        "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile"
-        ],
-        "body_service_hits": [
-          "viewer",
-          "browser",
-          "visor",
-          "visualizador"
-        ],
-        "body_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "service_hits": [
-          "viewer",
-          "mirror",
-          "visor",
-          "visualizador",
-          "browser"
-        ],
-        "identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "ui_signal": true,
-        "inputs": 3,
-        "forms": 3,
-        "buttons": 9,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [
-          "username",
-          "profile",
-          "post"
-        ],
-        "service_path_hint": true,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [
-          "how to "
-        ],
-        "editorial_marker_hits": [],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
-        "header_service_identity_hint": true,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 0,
-        "query_intent_hits": 0,
-        "search_signal_hits": 0,
-        "strong_search_evidence_hint": false,
-        "search_provider_hits": [],
-        "distinct_queries": 0,
-        "search_providers": [],
-        "search_evidence": [
-          "Web-verified viewer seed: https://tryadlicio.com/tools/reddit-viewer"
-        ],
-        "trusted_sources": [
-          "Web-verified seed 2026-10-03"
-        ],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
-        ],
-        "runtime_service_hits": [
-          "viewer",
-          "browser"
-        ],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": true,
-        "positive_frontend_signals": 5,
-        "tool_signal_hits": [
-          "analyzer",
-          "statistics"
-        ],
-        "editorial_signal_count": 1,
-        "internal_routes_checked": 2,
-        "query_urls": [
-          "https://tryadlicio.com/tools/reddit-viewer"
-        ],
-        "discovery_score": 5
-      },
-      "reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=0; providers=0; queries=0",
       "error": ""
     },
     {
@@ -3373,12 +4317,105 @@
       "error": ""
     },
     {
-      "domain": "support.reddithelp.com",
+      "domain": "www.yna.co.kr",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 10,
+      "query_count": 3,
+      "final_url": "https://www.yna.co.kr/view/AKR20250924061300009",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [
+          "reader",
+          "gallery"
+        ],
+        "identity_hits": [
+          "media",
+          "publication"
+        ],
+        "ui_signal": true,
+        "inputs": 81,
+        "forms": 0,
+        "buttons": 263,
+        "article_count": 2,
+        "article_structure_hint": true,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 3,
+        "search_signal_hits": 3,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 3,
+        "search_providers": [
+          "bing-rss",
+          "bing-html"
+        ],
+        "search_evidence": [
+          "bing-rss:우크라 영토 20% 러시아에 점령중...동부·동남부 격전 | 연합뉴스 우크라이나 북동부 수미 주와 이에 맞닿은 러시아 북서부 쿠르스크 주에서도 양국 군대의 공방이 벌어지면서 수미 주의 일부 마을이 러시아군에 점령됐다. 미콜라이우와 드니프로페트로우스크 등 2개 주의 접경지역에도 소규모이긴 하지만 러시아군 점령지가 ...",
+          "bing-html:우크라 영토 20% 러시아에 점령중...동부·동남부 격전 | 연합뉴스 yna.co.kr https://www.yna.co.kr › view 2025년 9월 24일 · 우크라이나 북동부 수미 주와 이에 맞닿은 러시아 북서부 쿠르스크 주에서도 양국 군대의 공방이 벌어지면서 수미 ..."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 2,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://www.yna.co.kr/view/AKR20250924061300009"
+        ],
+        "discovery_score": 18
+      },
+      "reason": "platform=twitter/x; service=reader/gallery; identity=media/publication; search_intent=0; providers=0; queries=3",
+      "error": ""
+    },
+    {
+      "domain": "hostedsoftware.org",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 2,
+      "final_url": "https://hostedsoftware.org/tools/priviblur/",
+      "evidence": {
+        "discovery_score": 18
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "redditinc.com",
       "platform": "reddit",
       "accepted": false,
-      "score": 12,
-      "query_count": 11,
-      "final_url": "https://support.reddithelp.com/hc/en-us",
+      "score": 11,
+      "query_count": 4,
+      "final_url": "https://redditinc.com/policies/user-agreement",
       "evidence": {
         "platform_hits": [
           "reddit"
@@ -3395,16 +4432,30 @@
         ],
         "body_service_hits": [],
         "body_identity_hits": [
-          "user"
+          "user",
+          "usuario",
+          "उपयोगकर्ता",
+          "usuário"
         ],
         "service_hits": [],
         "identity_hits": [
-          "user"
+          "subreddit",
+          "subreddits",
+          "post",
+          "user",
+          "usuario",
+          "publication",
+          "пользователь",
+          "用户",
+          "उपयोगकर्ता",
+          "مستخدم",
+          "منشور",
+          "usuário"
         ],
         "ui_signal": false,
-        "inputs": 0,
-        "forms": 0,
-        "buttons": 0,
+        "inputs": 20,
+        "forms": 4,
+        "buttons": 36,
         "article_count": 0,
         "article_structure_hint": false,
         "interactive_target_hits": [],
@@ -3419,20 +4470,20 @@
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
         "search_intent_hits": 0,
-        "query_intent_hits": 11,
-        "search_signal_hits": 11,
+        "query_intent_hits": 4,
+        "search_signal_hits": 4,
         "strong_search_evidence_hint": false,
         "search_provider_hits": [],
-        "distinct_queries": 11,
+        "distinct_queries": 4,
         "search_providers": [
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:reddit help moderator help information and answers to questions about moderating communities on reddit. user help support and information about managing your reddit account and using the platform."
+          "bing-rss:reddit user agreement this reddit user agreement (“terms”) applies to your access to and use of the websites, mobile apps, widgets, apis, emails, and other online products and services (collectively, the “services”) provided by reddit, inc. (“reddit,” “we,” “us,” or “our”)."
         ],
         "trusted_sources": [],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
         "runtime_platform_hits": [],
         "runtime_service_hits": [],
         "runtime_framework_hits": [],
@@ -3440,61 +4491,393 @@
         "positive_frontend_signals": 0,
         "tool_signal_hits": [],
         "editorial_signal_count": 0,
-        "internal_routes_checked": 0,
+        "internal_routes_checked": 3,
         "query_urls": [
-          "https://support.reddithelp.com/hc/en-us"
+          "https://redditinc.com/policies/user-agreement"
         ],
         "discovery_score": 16
       },
-      "reason": "platform=reddit; service=-; identity=user; search_intent=0; providers=0; queries=11",
+      "reason": "platform=reddit; service=-; identity=user; search_intent=0; providers=0; queries=4",
       "error": ""
     },
     {
-      "domain": "www.britannica.com",
+      "domain": "support.reddithelp.com",
       "platform": "reddit",
       "accepted": false,
       "score": 0,
-      "query_count": 11,
-      "final_url": "https://www.britannica.com/",
+      "query_count": 10,
+      "final_url": "https://support.reddithelp.com/hc/en-us",
       "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
         "discovery_score": 16
       },
-      "reason": "page unavailable",
+      "reason": "challenge/parked page detected",
       "error": ""
     },
     {
-      "domain": "microsoftedge.microsoft.com",
+      "domain": "petapod.com",
       "platform": "reddit",
       "accepted": false,
-      "score": 13,
+      "score": 29,
+      "query_count": 1,
+      "final_url": "https://petapod.com/en/catalog/redlib",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [
+          "redlib"
+        ],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [
+          "redlib"
+        ],
+        "header_service_hits": [
+          "frontend",
+          "alternative frontend"
+        ],
+        "header_identity_hits": [
+          "user"
+        ],
+        "body_service_hits": [
+          "frontend",
+          "alternative frontend",
+          "browser",
+          "reader",
+          "gallery"
+        ],
+        "body_identity_hits": [
+          "comments",
+          "user"
+        ],
+        "service_hits": [
+          "frontend",
+          "alternative frontend",
+          "browser",
+          "reader",
+          "gallery"
+        ],
+        "identity_hits": [
+          "comments",
+          "user"
+        ],
+        "ui_signal": true,
+        "inputs": 2,
+        "forms": 0,
+        "buttons": 509,
+        "article_count": 17,
+        "article_structure_hint": true,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [
+          "tracking"
+        ],
+        "service_kind": "viewer/frontend+tool",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:redlib - petapod redlib is a privacy-focused and lightweight alternative frontend for reddit, designed to enhance user experience by removing ads, tracking, and unnecessary..."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit",
+          "redlib"
+        ],
+        "runtime_service_hits": [
+          "frontend",
+          "alternative frontend"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 7,
+        "tool_signal_hits": [
+          "analytics",
+          "tracking"
+        ],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 2,
+        "query_urls": [
+          "https://petapod.com/en/catalog/redlib"
+        ],
+        "discovery_score": 14
+      },
+      "reason": "platform=reddit; service=frontend/alternative frontend; identity=user; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "dubai.dubizzle.com",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 4,
       "query_count": 2,
-      "final_url": "https://microsoftedge.microsoft.com/addons/search/bing%2Brelated%2Bsearch%2Bversion",
+      "final_url": "https://dubai.dubizzle.com/jobs/search/",
       "evidence": {
         "platform_hits": [],
         "twitter_x_context_ok": false,
         "brand_hits": [],
         "header_platform_hits": [],
         "header_brand_hits": [],
-        "header_service_hits": [
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [
           "browser"
         ],
-        "header_identity_hits": [],
-        "body_service_hits": [],
         "body_identity_hits": [
-          "profile"
+          "user"
         ],
         "service_hits": [
           "browser"
         ],
         "identity_hits": [
-          "profile"
+          "user"
         ],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 2,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 2,
+        "search_providers": [
+          "bing-html",
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-html:jobs in dubai , uae - dubizzle dubizzle.com https://dubai.dubizzle.com › jobs › search search for jobs careers and vacancies with dubizzle.com. submit your cv for free.",
+          "bing-rss:jobs in dubai, uae - dubizzle search for jobs careers and vacancies with dubizzle.com. submit your cv for free."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 1,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://dubai.dubizzle.com/jobs/search/"
+        ],
+        "discovery_score": 14
+      },
+      "reason": "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=2",
+      "error": ""
+    },
+    {
+      "domain": "findby.co.kr",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 2,
+      "final_url": "https://findby.co.kr/search/34377",
+      "evidence": {
+        "discovery_score": 14
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "blog.octobrowser.net",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://blog.octobrowser.net/anonymous-reddit-browsing-how-to-go-incognito-on-reddit",
+      "evidence": {
+        "discovery_score": 13
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "shadowly.app",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 23,
+      "query_count": 1,
+      "final_url": "https://shadowly.app/en/twitter-viewer",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "tweets",
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 41,
+        "forms": 8,
+        "buttons": 69,
+        "article_count": 1,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "profile",
+          "handle",
+          "twitter"
+        ],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is ",
+          "how to "
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "service_kind": "viewer/frontend+tool",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:twitter viewer: see tweets & media without an account | shadowly view a public twitter (x) profile without signing in: bio, counts, tweets, reposts, photos and videos. the newest item in each tab is free."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "editorial_signal_count": 2,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://shadowly.app/en/twitter-viewer"
+        ],
+        "discovery_score": 12
+      },
+      "reason": "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "jamesiv.es",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 17,
+      "query_count": 1,
+      "final_url": "https://jamesiv.es/reddit-viewer/",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [
+          "viewer"
+        ],
+        "identity_hits": [],
         "ui_signal": false,
         "inputs": 0,
         "forms": 0,
@@ -3512,6 +4895,79 @@
         "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:reddit viewer reddit viewer single page application built with react and redux"
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit"
+        ],
+        "runtime_service_hits": [
+          "viewer"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 3,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://jamesiv.es/reddit-viewer/"
+        ],
+        "discovery_score": 12
+      },
+      "reason": "platform=reddit; service=viewer; identity=-; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "map.naver.com",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 4,
+      "query_count": 2,
+      "final_url": "https://map.naver.com/p/search/%ED%94%BC%EC%9E%90",
+      "evidence": {
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [],
+        "identity_hits": [],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
         "search_intent_hits": 0,
         "query_intent_hits": 2,
         "search_signal_hits": 2,
@@ -3519,47 +4975,52 @@
         "search_provider_hits": [],
         "distinct_queries": 2,
         "search_providers": [
-          "bing-html",
-          "bing-rss"
+          "bing-html"
         ],
         "search_evidence": [
-          "bing-html:microsoft edge add-ons - bing+related+search+version microsoft.com https://microsoftedge.microsoft.com › addons › search › ... this extension can provide a more convenient and efficient bing search experience.",
-          "bing-rss:microsoft edge add-ons - bing+related+search+version supports text, image, video, and news searches. remove search ads of bing. make microsoft edge your own with extensions and themes that help you personalise the browser and be more productive."
+          "bing-html:네이버 지도 naver.com https://map.naver.com › search › 피자 방문 중인 사이트에서 설명을 제공하지 않습니다."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [],
-        "runtime_service_hits": [
-          "browser"
-        ],
-        "runtime_framework_hits": [
-          "react"
-        ],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
         "runtime_service_hint": false,
-        "positive_frontend_signals": 3,
-        "tool_signal_hits": [
-          "tracking"
-        ],
+        "positive_frontend_signals": 1,
+        "tool_signal_hits": [],
         "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://microsoftedge.microsoft.com/addons/search/bing%2Brelated%2Bsearch%2Bversion"
+          "https://map.naver.com/p/search/%ED%94%BC%EC%9E%90"
         ],
-        "discovery_score": 14
+        "discovery_score": 12
       },
-      "reason": "platform=-; service=browser; identity=profile; search_intent=0; providers=0; queries=2",
+      "reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=2",
       "error": ""
     },
     {
-      "domain": "www.wikiwand.com",
+      "domain": "tv.yandex.com",
       "platform": "twitter",
       "accepted": false,
       "score": 0,
-      "query_count": 3,
-      "final_url": "https://www.wikiwand.com/en/Twitter%2C_Inc.",
+      "query_count": 2,
+      "final_url": "https://tv.yandex.com/showcaptchafast?d=B9F10C41A8FE63F5BE4E4FD57870E10D7F0C46F50995B01F4CCD626D71BAE76BE1AAA892C53A8897D90C4E4BB1B6E1269BB0CD7EA5&retpath=aHR0cHM6Ly90di55YW5kZXguY29tL3NlYXJjaD90ZXh0PSVEOSU4MiVEOCVCNSVEOCVBOSUyQiVEOCVCOSVEOCVCNCVEOSU4MiUyQiVEOCVBNyVEOSU4NCVEOSU4NSVEOSU4OCVEOSU4MiVEOCVCOSUyQiVEOCVBNyVEOSU4NCVEOCVCMSVEOCVCMyVEOSU4NSVEOSU4QSZscj0yMTIwNg%2C%2C_777ae01c84011096d191d7c9b6f5fe78&s=d0d5577cc70b3a9e79d3d9bad29db099",
       "evidence": {
-        "discovery_score": 14
+        "discovery_score": 12
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "wenku.baidu.com",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 2,
+      "final_url": "https://wenku.baidu.com/view/7a151e895c1b6bd97f192279168884868662b8d1.html",
+      "evidence": {
+        "discovery_score": 12
       },
       "reason": "challenge/parked page detected",
       "error": ""
@@ -3636,12 +5097,237 @@
       "error": ""
     },
     {
-      "domain": "anony.co.uk",
+      "domain": "redlib.bynipun.com",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 18,
+      "query_count": 1,
+      "final_url": "https://redlib.bynipun.com/",
+      "evidence": {
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [
+          "redlib"
+        ],
+        "header_platform_hits": [],
+        "header_brand_hits": [
+          "redlib"
+        ],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [],
+        "identity_hits": [],
+        "ui_signal": true,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": true,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 1,
+        "search_signal_hits": 1,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:redlib | adversarial intelligence redlib is a research workspace for ai safety practitioners searching a curated corpus of adversarial jailbreak prompts."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 3,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://redlib.bynipun.com/"
+        ],
+        "discovery_score": 11
+      },
+      "reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "www.redlib.cakez.net",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://www.redlib.cakez.net/",
+      "evidence": {
+        "trusted_sources": [],
+        "search_providers": [
+          "bing-rss"
+        ],
+        "fetch_error": "URLError: <urlopen error [SSL: SSLV3_ALERT_HANDSHAKE_FAILURE] sslv3 alert handshake failure (_ssl.c:1011)>",
+        "status_code": null,
+        "discovery_score": 11
+      },
+      "reason": "page unavailable",
+      "error": ""
+    },
+    {
+      "domain": "aijourn.com",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 23,
+      "query_count": 1,
+      "final_url": "https://aijourn.com/best-7-twitter-private-account-viewer-tools/",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x",
+          "nitter"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [
+          "nitter"
+        ],
+        "header_platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "profile",
+          "post",
+          "posts",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "front-end",
+          "alternative front-end",
+          "reader"
+        ],
+        "body_identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "instance",
+          "browser",
+          "reader"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 67,
+        "forms": 17,
+        "buttons": 110,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [
+          "username"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "how to ",
+          "best ",
+          "guide",
+          "review"
+        ],
+        "editorial_marker_hits": [
+          "pros and cons"
+        ],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:best 7 twitter private account viewer tools | the ai journal a private twitter viewer is most useful when it’s honest about limits and focused on public browsing. the best tools help you review public profiles, public posts, trends, and hashtags without forcing a login."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend",
+          "front end",
+          "browser",
+          "reader"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 8,
+        "tool_signal_hits": [
+          "analytics",
+          "tracker",
+          "tracking"
+        ],
+        "editorial_signal_count": 5,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://aijourn.com/best-7-twitter-private-account-viewer-tools/"
+        ],
+        "discovery_score": 10
+      },
+      "reason": "platform=twitter/x; service=viewer; identity=profile/post/posts/media; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "newtechdojo.com",
       "platform": "reddit",
       "accepted": false,
       "score": 23,
       "query_count": 1,
-      "final_url": "https://anony.co.uk/reddit/subreddit/",
+      "final_url": "https://newtechdojo.com/tools/social-viewer/reddit-anonymous/",
       "evidence": {
         "platform_hits": [
           "reddit"
@@ -3656,20 +5342,15 @@
           "viewer"
         ],
         "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comments",
-          "post",
-          "posts",
-          "profile"
+          "posts"
         ],
-        "body_service_hits": [
-          "viewer"
-        ],
+        "body_service_hits": [],
         "body_identity_hits": [
-          "subreddit",
-          "post",
+          "subreddits",
+          "comment",
+          "comments",
           "posts",
+          "user",
           "profile"
         ],
         "service_hits": [
@@ -3677,20 +5358,22 @@
           "frontend"
         ],
         "identity_hits": [
-          "subreddit",
           "subreddits",
+          "comment",
           "comments",
-          "post",
           "posts",
+          "user",
           "profile"
         ],
         "ui_signal": true,
-        "inputs": 11,
-        "forms": 3,
-        "buttons": 5,
-        "article_count": 18,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 8,
+        "article_count": 19,
         "article_structure_hint": true,
         "interactive_target_hits": [
+          "username",
+          "user",
           "reddit",
           "paste"
         ],
@@ -3698,9 +5381,10 @@
         "host_service_hint": false,
         "content_path_hint": false,
         "content_title_hits": [
-          "review"
+          "what is "
         ],
         "editorial_marker_hits": [
+          "subscribe",
           "newsletter"
         ],
         "non_frontend_service_hits": [],
@@ -3720,14 +5404,13 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:reddit subreddit viewer: browse subreddits online reddit subreddit viewer lets you explore posts, comments, trends, and community activity fast with a clean, easy-to-use subreddit browsing tool."
+          "bing-rss:reddit anonymous viewer - browse privately browse a user's public posts and comments without signing in — a private, no-account overview. explore publicly available reddit content with a privacy-conscious approach that keeps research simple, focused, and free from unnecessary account activity."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
+          "reddit"
         ],
         "runtime_service_hits": [
           "viewer",
@@ -3736,53 +5419,93 @@
         "runtime_framework_hits": [],
         "runtime_service_hint": true,
         "positive_frontend_signals": 4,
-        "tool_signal_hits": [
-          "tracking"
-        ],
-        "editorial_signal_count": 2,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 3,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://anony.co.uk/reddit/subreddit/"
+          "https://newtechdojo.com/tools/social-viewer/reddit-anonymous/"
         ],
         "discovery_score": 10
       },
-      "reason": "platform=reddit; service=viewer; identity=subreddit/subreddits/comments/post/posts/profile; search_intent=1; providers=1; queries=1",
+      "reason": "platform=reddit; service=viewer; identity=posts; search_intent=1; providers=1; queries=1",
       "error": ""
     },
     {
-      "domain": "www.anonview.com",
-      "platform": "reddit",
+      "domain": "twipeek.com",
+      "platform": "twitter",
       "accepted": false,
-      "score": 4,
+      "score": 23,
       "query_count": 1,
-      "final_url": "https://www.anonview.com/",
+      "final_url": "https://twipeek.com/",
       "evidence": {
-        "platform_hits": [],
-        "twitter_x_context_ok": false,
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
         "brand_hits": [],
-        "header_platform_hits": [],
+        "header_platform_hits": [
+          "twitter"
+        ],
         "header_brand_hits": [],
-        "header_service_hits": [],
-        "header_identity_hits": [],
-        "body_service_hits": [],
-        "body_identity_hits": [],
-        "service_hits": [],
-        "identity_hits": [],
-        "ui_signal": false,
-        "inputs": 0,
-        "forms": 0,
-        "buttons": 0,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "posts",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "browser"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 16,
+        "article_count": 25,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "user",
+          "profile",
+          "paste"
+        ],
         "service_path_hint": false,
         "host_service_hint": false,
         "content_path_hint": false,
         "content_title_hits": [],
         "editorial_marker_hits": [],
         "non_frontend_service_hits": [],
-        "service_kind": "unknown",
-        "header_service_identity_hint": false,
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
         "search_intent_hits": 1,
@@ -3797,55 +5520,286 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:home | anonview browse reddit anonymously with anonview - a modern, distraction-free viewer for subreddits, posts, and comments. no account needed, clean interface, and fast loading times."
+          "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
         ],
         "trusted_sources": [],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend"
+        ],
         "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 0,
-        "tool_signal_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analytics"
+        ],
         "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://www.anonview.com/"
+          "https://twipeek.com/"
         ],
         "discovery_score": 10
       },
-      "reason": "platform=-; service=-; identity=-; search_intent=1; providers=1; queries=1",
+      "reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
       "error": ""
     },
     {
-      "domain": "www.behance.net",
+      "domain": "viewtter.com",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 23,
+      "query_count": 1,
+      "final_url": "https://viewtter.com/",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "twitter"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "user",
+          "profile",
+          "posts",
+          "publication"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "user",
+          "profile",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "browser"
+        ],
+        "identity_hits": [
+          "user",
+          "profile",
+          "posts",
+          "handle",
+          "media",
+          "publication"
+        ],
+        "ui_signal": true,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 16,
+        "article_count": 25,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "twitter",
+          "paste",
+          "view"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is ",
+          "how to ",
+          "review"
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:twitter viewer – view twitter profiles and posts quickly view twitter profiles, posts, and timelines with viewtter, a fast, simple twitter viewer for exploring public content without logging in or creating an account."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analytics"
+        ],
+        "editorial_signal_count": 3,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://viewtter.com/"
+        ],
+        "discovery_score": 10
+      },
+      "reason": "platform=twitter; service=viewer; identity=user/profile/posts/publication; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "viewvix.com",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 23,
+      "query_count": 1,
+      "final_url": "https://viewvix.com/reddit/user/",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "posts",
+          "user",
+          "profile"
+        ],
+        "body_service_hits": [
+          "viewer"
+        ],
+        "body_identity_hits": [
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend"
+        ],
+        "identity_hits": [
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile"
+        ],
+        "ui_signal": true,
+        "inputs": 18,
+        "forms": 2,
+        "buttons": 11,
+        "article_count": 20,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "user",
+          "reddit",
+          "paste"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is ",
+          "review"
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:reddit user viewer – view reddit profiles and activity what is reddit user viewer? a clear profile overview reddit user viewer helps you explore public reddit profiles, activity patterns, interests, and shared content through a simple, focused experience."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 2,
+        "internal_routes_checked": 1,
+        "query_urls": [
+          "https://viewvix.com/reddit/user/"
+        ],
+        "discovery_score": 10
+      },
+      "reason": "platform=reddit; service=viewer; identity=posts/user/profile; search_intent=1; providers=1; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "selfhostsource.com",
       "platform": "tumblr",
       "accepted": false,
-      "score": 4,
+      "score": 11,
       "query_count": 1,
-      "final_url": "https://www.behance.net/search/projects/etherapy%20designer",
+      "final_url": "https://selfhostsource.com/software/priviblur/",
       "evidence": {
         "platform_hits": [],
         "twitter_x_context_ok": false,
-        "brand_hits": [],
+        "brand_hits": [
+          "priviblur"
+        ],
         "header_platform_hits": [],
-        "header_brand_hits": [],
+        "header_brand_hits": [
+          "priviblur"
+        ],
         "header_service_hits": [],
         "header_identity_hits": [],
-        "body_service_hits": [
-          "gallery"
-        ],
+        "body_service_hits": [],
         "body_identity_hits": [
-          "blog"
+          "user"
         ],
-        "service_hits": [
-          "gallery"
-        ],
+        "service_hits": [],
         "identity_hits": [
-          "blog",
-          "post",
-          "tags"
+          "user",
+          "tag"
         ],
         "ui_signal": false,
         "inputs": 0,
@@ -3871,37 +5825,37 @@
         "search_provider_hits": [],
         "distinct_queries": 1,
         "search_providers": [
-          "bing-html"
+          "bing-rss"
         ],
         "search_evidence": [
-          "bing-html:etherapy designer projects :: photos, videos, logos ... - behance behance.net https://www.behance.net › search › projects › etherapy designer behance is the world's largest creative network for showcasing and discovering creative etherapy designer work"
+          "bing-rss:> priviblur priviblur is a self-hosted privacy-focused image processing tool designed to help users blur faces and sensitive information within images before sharing them. it leverages advanced algorithms to automatically detect and obscure identifiable features, ensuring the protection of personal privacy."
         ],
         "trusted_sources": [],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
         "runtime_platform_hits": [],
         "runtime_service_hits": [],
         "runtime_framework_hits": [],
         "runtime_service_hint": false,
-        "positive_frontend_signals": 1,
+        "positive_frontend_signals": 2,
         "tool_signal_hits": [],
         "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://www.behance.net/search/projects/etherapy%20designer"
+          "https://selfhostsource.com/software/priviblur/"
         ],
-        "discovery_score": 8
+        "discovery_score": 10
       },
-      "reason": "platform=-; service=gallery; identity=blog/post/tags; search_intent=0; providers=0; queries=1",
+      "reason": "platform=-; service=-; identity=user/tag; search_intent=0; providers=0; queries=1",
       "error": ""
     },
     {
-      "domain": "www.yelp.com",
+      "domain": "g.itadn.com",
       "platform": "tumblr",
       "accepted": false,
-      "score": 4,
+      "score": 1,
       "query_count": 1,
-      "final_url": "https://www.yelp.com/search?find_desc=Pizza&find_loc=28005%2BMadrid&msockid=0b0d2cfd29a46b49290434dc28eb6a3e",
+      "final_url": "https://g.itadn.com/",
       "evidence": {
         "platform_hits": [],
         "twitter_x_context_ok": false,
@@ -3911,28 +5865,276 @@
         "header_service_hits": [],
         "header_identity_hits": [],
         "body_service_hits": [],
-        "body_identity_hits": [],
-        "service_hits": [],
-        "identity_hits": [],
+        "body_identity_hits": [
+          "用户"
+        ],
+        "service_hits": [
+          "代理"
+        ],
+        "identity_hits": [
+          "用户"
+        ],
         "ui_signal": false,
-        "inputs": 0,
-        "forms": 0,
-        "buttons": 0,
+        "inputs": 7,
+        "forms": 7,
+        "buttons": 28,
         "article_count": 0,
         "article_structure_hint": false,
         "interactive_target_hits": [],
-        "service_path_hint": true,
+        "service_path_hint": false,
         "host_service_hint": false,
         "content_path_hint": false,
-        "content_title_hits": [
-          "best ",
-          "top ",
-          "guide"
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "unknown",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 1,
+        "search_signal_hits": 1,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
         ],
+        "search_evidence": [
+          "bing-rss:priviblur 中文介绍与下载 · 注重隐私的 tumblr 替代前端 priviblur 是一个代理。 它代替你向 tumblr 发起请求,让你可以在不被跟踪的情况下浏览。 它也不需要账户。 让你无需登录即可查看你喜欢的博客。 它轻量级且无需 javascript 即可运行。 与 tumblr 相比,提供了更快的体验。 它拥有现代设计。"
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 0,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://g.itadn.com/repos/syeopite/priviblur"
+        ],
+        "discovery_score": 10
+      },
+      "reason": "platform=-; service=代理; identity=用户; search_intent=0; providers=0; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "event-theme.com",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://event-theme.com/",
+      "evidence": {
+        "trusted_sources": [],
+        "search_providers": [
+          "bing-rss"
+        ],
+        "fetch_error": "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'event-theme.com'. (_ssl.c:1011)>",
+        "status_code": null,
+        "discovery_score": 10
+      },
+      "reason": "page unavailable",
+      "error": ""
+    },
+    {
+      "domain": "fotki.yandex.com",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://fotki.yandex.com/showcaptchafast?d=64E23F6D36F08369410FA8251FC1D3ED4AAB5A23146477E50714B53B4819809F983C43344618D18FA7D2DA5FCBE4DA07D2A2B5B4EF&retpath=aHR0cHM6Ly9mb3RraS55YW5kZXguY29tL3NlYXJjaD90ZXh0PXglMkI3NSUyQnZjJTJCYmlvcyUyQiUyQmR1bXAmbHI9MjEyMDYmbWlzc3dvcmQ9MQ%2C%2C_0a6806b06024fc0cea2800d3ec53d5be&s=68dffd606a5b768ce42188b87ef14663",
+      "evidence": {
+        "discovery_score": 8
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "ojs.aaai.org",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://ojs.aaai.org/",
+      "evidence": {
+        "discovery_score": 8
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "tv.yandex.com",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://tv.yandex.com/showcaptchafast?d=31FDFF2683BBB54C5598339199A984F3A04792F4BA0604B8F692F7DFC94B0EE64973570B234E831E46E5CFDAE4CFE7F3F4740F199F&retpath=aHR0cHM6Ly90di55YW5kZXguY29tL3NlYXJjaD90ZXh0PSVEOSU4MiVEOCVCNSVEOCVBOSUyQiVEOCVCOSVEOCVCNCVEOSU4MiUyQiVEOCVBNyVEOSU4NCVEOSU4NSVEOSU4OCVEOSU4MiVEOCVCOSUyQiVEOCVBNyVEOSU4NCVEOCVCMSVEOCVCMyVEOSU4NSVEOSU4QSZscj0yMTQxNCZwPTA%2C_4650ee76eef9de06be4660df47fdf1be&s=7a1d2ceeb59debb8261c2ba9667d270c",
+      "evidence": {
+        "discovery_score": 8
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "wap.yandex.com",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://wap.yandex.com/showcaptchafast?d=DD0CF4F73B8496FF69031847118619913C849D703DC8D3797B56C030F3B1AA81B12B13951425352E9959FC326EB96060BD64D9D3C3&retpath=aHR0cHM6Ly93YXAueWFuZGV4LmNvbS9zZWFyY2g_dGV4dD0lRDklODUlRDklODglRDklODIlRDglQjklMkIlRDklODIlRDglQjUlRDglQTklMkIlRDglQjklRDglQjQlRDklODIlMkIlRDglQUMlRDklODUlRDklOEElRDglQjklMkIlMkIlRDglQTclRDklODQlRDklODUlRDglQjMlRDklODQlRDglQjMlRDklODQlRDglQTclRDglQUEmbHI9MjEyMDYmbWlzc3dvcmQ9MQ%2C%2C_f29b3ac5b383ed9bbc812cb21a373de1&s=530db1091418a8c0bb8a883be22bdd95",
+      "evidence": {
+        "discovery_score": 8
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "wap.yandex.com",
+      "platform": "twitter",
+      "accepted": false,
+      "score": 0,
+      "query_count": 1,
+      "final_url": "https://wap.yandex.com/showcaptchafast?d=AAD5651F4E728ADB99B1B1FFE51F0D51D97210425D5F7FB07FF54DB4C3D22CC3F27C5F07D5A9DB3D3023AE245406BFE0B92164C439&retpath=aHR0cHM6Ly93YXAueWFuZGV4LmNvbS9zZWFyY2g_dGV4dD0lRDklODIlRDglQjUlRDglQTklMkIlRDglQjklRDglQjQlRDklODIlMkIlRDglQTclRDklODQlRDklODUlRDklODglRDklODIlRDglQjklMkIlRDglQTclRDklODQlRDglQTMlRDglQjUlRDklODQlRDklOEEmbHI9MjEyMDY%2C_2731cc4d2dbca8692dd89cd6170a211e&s=be5af82f8ad669af5975f207868047f0",
+      "evidence": {
+        "discovery_score": 8
+      },
+      "reason": "challenge/parked page detected",
+      "error": ""
+    },
+    {
+      "domain": "redinfinite.com",
+      "platform": "reddit",
+      "accepted": false,
+      "score": 13,
+      "query_count": 1,
+      "final_url": "https://redinfinite.com/",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [
+          "subreddit"
+        ],
+        "body_service_hits": [],
+        "body_identity_hits": [
+          "subreddit"
+        ],
+        "service_hits": [],
+        "identity_hits": [
+          "subreddit"
+        ],
+        "ui_signal": true,
+        "inputs": 2,
+        "forms": 0,
+        "buttons": 8,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [
+          "user",
+          "subreddit"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "unknown",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 1,
+        "search_signal_hits": 1,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:redinfinite — infinite reddit scroller swipe through reddit like a feed. pick a subreddit and go — no account needed."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit",
+          "subreddit"
+        ],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 1,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 1,
+        "query_urls": [
+          "https://redinfinite.com/"
+        ],
+        "discovery_score": 6
+      },
+      "reason": "platform=reddit; service=-; identity=subreddit; search_intent=0; providers=0; queries=1",
+      "error": ""
+    },
+    {
+      "domain": "ucctsg.com",
+      "platform": "tumblr",
+      "accepted": false,
+      "score": 12,
+      "query_count": 1,
+      "final_url": "https://ucctsg.com/",
+      "evidence": {
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "browser"
+        ],
+        "header_identity_hits": [
+          "用户"
+        ],
+        "body_service_hits": [
+          "browser"
+        ],
+        "body_identity_hits": [
+          "用户"
+        ],
+        "service_hits": [
+          "browser"
+        ],
+        "identity_hits": [
+          "用户"
+        ],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 7,
+        "article_count": 6,
+        "article_structure_hint": true,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
         "editorial_marker_hits": [],
         "non_frontend_service_hits": [],
         "service_kind": "viewer/frontend",
-        "header_service_identity_hint": false,
+        "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
         "search_intent_hits": 0,
@@ -3945,64 +6147,27 @@
           "bing-html"
         ],
         "search_evidence": [
-          "bing-html:top 10 best pizza near 28005 madrid , spain - updated 2026 - yelp yelp.com https://www.yelp.com › search top 10 best pizza in 28005 madrid, spain - last updated september 2026 - yelp - pura vida, la pizzateca, la capricciosa, il ... más información reseñas: 345"
+          "bing-html:uc浏览器 - 快速安全的网页 浏览器 ,内置vpn与广告拦截 ucctsg.com https://ucctsg.com uc浏览器(uc browser)是一款面向 pc、mac 和移动端的快速安全网页浏览器,内置 vpn 加密与广告拦截能力,提供更清爽、更 ... 阅读更多"
         ],
         "trusted_sources": [],
-        "fetch_via": "jina",
-        "fetch_status_code": null,
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
         "runtime_platform_hits": [],
-        "runtime_service_hits": [],
+        "runtime_service_hits": [
+          "browser"
+        ],
         "runtime_framework_hits": [],
         "runtime_service_hint": false,
-        "positive_frontend_signals": 1,
+        "positive_frontend_signals": 2,
         "tool_signal_hits": [],
-        "editorial_signal_count": 3,
+        "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://www.yelp.com/search?find_desc=Pizza&find_loc=28005%2BMadrid&msockid=0b0d2cfd29a46b49290434dc28eb6a3e"
+          "https://ucctsg.com/"
         ],
-        "discovery_score": 8
+        "discovery_score": 6
       },
-      "reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
-      "error": ""
-    },
-    {
-      "domain": "ebs.publicnow.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://ebs.publicnow.com/view/8EC356EA8BE10879B7270231B36DE164AADB8595",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "findby.co.kr",
-      "platform": "twitter",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://findby.co.kr/search/34377",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "www.yelp.com",
-      "platform": "twitter",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://www.yelp.com/search?find_desc=Hotels&find_loc=Bellevue%2C%2BWA&msockid=0449c3dd0847619e3d7cdbe509ae607a",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
+      "reason": "platform=-; service=browser; identity=用户; search_intent=0; providers=0; queries=1",
       "error": ""
     },
     {
@@ -4073,46 +6238,164 @@
       "error": ""
     },
     {
-      "domain": "www.cntraveler.com",
-      "platform": "twitter",
+      "domain": "www.ucweb.com",
+      "platform": "tumblr",
       "accepted": false,
-      "score": 0,
+      "score": 7,
       "query_count": 1,
-      "final_url": "https://www.cntraveler.com/gallery/best-things-to-do-in-tokyo",
+      "final_url": "https://www.ucweb.com/download/UCWEB",
       "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [
-          "best ",
-          "top ",
-          "guide",
-          "list of "
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "browser"
         ],
-        "editorial_marker_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [
+          "browser"
+        ],
+        "identity_hits": [],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 2,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
         "service_path_hint": false,
         "host_service_hint": false,
-        "article_structure_hint": true,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 1,
+        "search_signal_hits": 1,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-html"
+        ],
+        "search_evidence": [
+          "bing-html:uc browser | powerful, personal and private web browser ucweb.com https://www.ucweb.com download uc browser today and enjoy a faster, safer, and more private online experience. with built-in vpn protection and ... 阅读更多",
+          "bing-html:uc browser ucweb.com https://www.ucweb.com › download › ucweb copyright © 2025 ucweb all rights reserved."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 1,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://www.ucweb.com/",
+          "https://www.ucweb.com/download/UCWEB"
+        ],
         "discovery_score": 6
       },
-      "reason": "article/content page, not a frontend endpoint",
+      "reason": "platform=-; service=browser; identity=-; search_intent=0; providers=0; queries=1",
       "error": ""
     },
     {
-      "domain": "www.producthunt.com",
+      "domain": "blog.csdn.net",
       "platform": "tumblr",
       "accepted": false,
-      "score": 0,
+      "score": 6,
       "query_count": 1,
-      "final_url": "https://www.producthunt.com/",
+      "final_url": "https://blog.csdn.net/",
       "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [
+          "博文"
         ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
+        "body_service_hits": [
+          "reader"
+        ],
+        "body_identity_hits": [
+          "tag",
+          "用户"
+        ],
+        "service_hits": [
+          "前端",
+          "实例",
+          "reader"
+        ],
+        "identity_hits": [
+          "blog",
+          "tag",
+          "用户",
+          "博文"
+        ],
+        "ui_signal": false,
+        "inputs": 2,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "unknown",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 1,
+        "search_signal_hits": 1,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-html"
+        ],
+        "search_evidence": [
+          "bing-html:arp协议 详解 ------- 一看就懂-csdn博客 csdn.net https://blog.csdn.net › xiaoxiaoxiexies › article › details › ... 2021年9月9日 · arp协议之基础知识 arp协议是“address resolution protocol”(地址解析协议)的缩写。 其作用是在以太网环境 ...",
+          "bing-html:arp协议详解 -csdn博客 csdn.net https://blog.csdn.net › ever_peng › article › details 2018年4月19日 · 本文深入探讨了arp协议的作用及其在网络通信中的重要性。 介绍了arp出现的原因、两种映射方式(静态映射与动 ..."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [
+          "react",
+          "vue"
+        ],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 0,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://blog.csdn.net/xiaoxiaoxiexies/article/details/120211303",
+          "https://blog.csdn.net/ever_peng/article/details/80008638"
+        ],
         "discovery_score": 6
       },
-      "reason": "page unavailable",
+      "reason": "platform=-; service=前端/实例/reader; identity=博文; search_intent=0; providers=0; queries=1",
       "error": ""
     },
     {
@@ -4489,17 +6772,15 @@
       "query_count": 1,
       "final_url": "https://www.gnu.org/",
       "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [
-          "what is "
+        "trusted_sources": [
+          "GitHub:highda/stealth-continued"
         ],
-        "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": false,
+        "search_providers": [],
+        "fetch_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
+        "status_code": null,
         "discovery_score": 3
       },
-      "reason": "article/content page, not a frontend endpoint",
+      "reason": "page unavailable",
       "error": ""
     },
     {

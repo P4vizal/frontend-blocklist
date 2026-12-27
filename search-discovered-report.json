@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-27T10:44:54Z",
+  "generated": "2026-12-27T11:09:59Z",
   "report_schema_version": 2,
   "status": "no_update",
   "accepted": [],
@@ -124,7 +124,7 @@
       "in_discovery_history": true,
       "verified_seed": true,
       "validation_accepted": true,
-      "validation_reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=1; providers=1; queries=2"
+      "validation_reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=0; providers=0; queries=0"
     },
     {
       "platform": "reddit",
@@ -134,7 +134,7 @@
       "in_discovery_history": true,
       "verified_seed": true,
       "validation_accepted": true,
-      "validation_reason": "platform=reddit; service=viewer; identity=comments/posts; search_intent=2; providers=2; queries=1"
+      "validation_reason": "platform=reddit; service=viewer; identity=comments/posts; search_intent=1; providers=1; queries=0"
     },
     {
       "platform": "reddit",
@@ -163,8 +163,8 @@
       "in_blocklist": true,
       "in_discovery_history": true,
       "verified_seed": true,
-      "validation_accepted": false,
-      "validation_reason": "page unavailable"
+      "validation_accepted": true,
+      "validation_reason": "platform=tumblr; service=viewer/browser/gallery; identity=blogs; search_intent=0; providers=0; queries=0"
     },
     {
       "platform": "tumblr",
@@ -183,8 +183,8 @@
       "in_blocklist": true,
       "in_discovery_history": true,
       "verified_seed": true,
-      "validation_accepted": false,
-      "validation_reason": "page unavailable"
+      "validation_accepted": true,
+      "validation_reason": "platform=twitter/x; service=viewer; identity=profile/post/posts; search_intent=0; providers=0; queries=0"
     },
     {
       "platform": "twitter",
@@ -204,7 +204,7 @@
       "in_discovery_history": true,
       "verified_seed": true,
       "validation_accepted": false,
-      "validation_reason": "page unavailable"
+      "validation_reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=0"
     },
     {
       "platform": "twitter",
@@ -214,7 +214,7 @@
       "in_discovery_history": true,
       "verified_seed": true,
       "validation_accepted": false,
-      "validation_reason": "page unavailable"
+      "validation_reason": "challenge/parked page detected"
     },
     {
       "platform": "twitter",
@@ -227,14 +227,16 @@
       "validation_reason": "page unavailable"
     }
   ],
-  "verified_frontend_count": 6,
-  "verified_existing_seed_count": 6,
+  "verified_frontend_count": 8,
+  "verified_existing_seed_count": 8,
   "verified_existing_seeds": [
     "redditprofile.com",
     "tryadlicio.com",
     "viewanonymous.com",
     "www.peekstr.com",
     "cascadr.co",
+    "www.tumviews.com",
+    "ilo.so",
     "tweetviewer.com"
   ],
   "verified_frontend_domains": [
@@ -269,6 +271,18 @@
       "verified": true
     },
     {
+      "platform": "tumblr",
+      "domain": "www.tumviews.com",
+      "kind": "verified_seed",
+      "verified": true
+    },
+    {
+      "platform": "twitter",
+      "domain": "ilo.so",
+      "kind": "verified_seed",
+      "verified": true
+    },
+    {
       "platform": "twitter",
       "domain": "tweetviewer.com",
       "kind": "verified_seed",
@@ -277,15 +291,10 @@
   ],
   "newly_discovered_count": 0,
   "github_discovered_candidate_count": 19,
-  "search_queries": 72,
+  "search_queries": 0,
   "search_backend": "bing-rss-fallback",
-  "discovery_mode": "daily",
-  "active_search_languages": [
-    "en",
-    "es",
-    "pt",
-    "it"
-  ],
+  "discovery_mode": "deep",
+  "active_search_languages": [],
   "language_rotation": [
     "fr",
     "de",
@@ -311,11 +320,11 @@
     5
   ],
   "search_backend_disabled": false,
-  "search_pages_succeeded": 131,
-  "search_queries_with_results": 72,
+  "search_pages_succeeded": 0,
+  "search_queries_with_results": 0,
   "search_queries_without_results": 0,
   "search_backend_failures": 0,
-  "search_fallbacks": 60,
+  "search_fallbacks": 0,
   "source_candidate_counts": {
     "github": 19,
     "gitlab": 0,
@@ -324,8 +333,8 @@
     "urlscan": 0
   },
   "validation_crash_count": 0,
-  "candidates_discovered": 149,
-  "validated_candidates": 46,
+  "candidates_discovered": 113,
+  "validated_candidates": 26,
   "pending_verification_count": 62,
   "pending_status_counts": {
     "challenge_blocked": 12,
@@ -352,13 +361,13 @@
       "providers": [],
       "search_evidence": [],
       "first_seen": "2026-12-20T09:46:27Z",
-      "last_attempt": "2026-12-27T10:44:54Z",
-      "last_attempt_epoch": 1798368294.2633305,
-      "attempts": 9,
+      "last_attempt": "2026-12-27T11:09:59Z",
+      "last_attempt_epoch": 1798369799.4962049,
+      "attempts": 10,
       "status": "temporary_unavailable",
       "last_reason": "page unavailable",
       "discovery_score": 6,
-      "next_retry_epoch": 1798973094.2633305
+      "next_retry_epoch": 1798974599.4962049
     },
     {
       "domain": "wenku.baidu.com",
@@ -951,13 +960,13 @@
         "bing-rss:twitter viewer: see tweets & media without an account | shadowly view a public twitter (x) profile without signing in: bio, counts, tweets, reposts, photos and videos. the newest item in each tab is free."
       ],
       "first_seen": "2026-12-24T10:57:37Z",
-      "last_attempt": "2026-12-25T11:07:39Z",
-      "last_attempt_epoch": 1798196859.1868715,
-      "attempts": 2,
+      "last_attempt": "2026-12-27T11:09:59Z",
+      "last_attempt_epoch": 1798369799.4962049,
+      "attempts": 3,
       "status": "search_strong_but_page_unverified",
       "last_reason": "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1",
       "discovery_score": 12,
-      "next_retry_epoch": 1798369659.1868715
+      "next_retry_epoch": 1798715399.4962049
     },
     {
       "domain": "jamesiv.es",
@@ -1108,6 +1117,31 @@
       "last_reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=1",
       "discovery_score": 11,
       "next_retry_epoch": 1798456457.016129
+    },
+    {
+      "domain": "twipeek.com",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter anonymous viewer\""
+      ],
+      "urls": [
+        "https://twipeek.com/"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-rss"
+      ],
+      "search_evidence": [
+        "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
+      ],
+      "first_seen": "2026-12-24T10:57:37Z",
+      "last_attempt": "2026-12-27T11:09:59Z",
+      "last_attempt_epoch": 1798369799.4962049,
+      "attempts": 3,
+      "status": "search_strong_but_page_unverified",
+      "last_reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
+      "discovery_score": 10,
+      "next_retry_epoch": 1798715399.4962049
     },
     {
       "domain": "bridgly.app",
@@ -1308,31 +1342,6 @@
       "last_reason": "platform=reddit; service=viewer; identity=subreddit/subreddits/comments/post/posts/profile; search_intent=1; providers=1; queries=1",
       "discovery_score": 10,
       "next_retry_epoch": 1798542459.1868715
-    },
-    {
-      "domain": "twipeek.com",
-      "platform": "twitter",
-      "queries": [
-        "\"twitter anonymous viewer\""
-      ],
-      "urls": [
-        "https://twipeek.com/"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-rss"
-      ],
-      "search_evidence": [
-        "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
-      ],
-      "first_seen": "2026-12-24T10:57:37Z",
-      "last_attempt": "2026-12-25T11:07:39Z",
-      "last_attempt_epoch": 1798196859.1868715,
-      "attempts": 2,
-      "status": "search_strong_but_page_unverified",
-      "last_reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
-      "discovery_score": 10,
-      "next_retry_epoch": 1798369659.1868715
     },
     {
       "domain": "aijourn.com",
@@ -1710,6 +1719,81 @@
       "next_retry_epoch": 1798456457.016129
     },
     {
+      "domain": "ebs.publicnow.com",
+      "platform": "tumblr",
+      "queries": [
+        "\"Tumblr mirror\" \"without login\" -news -article -guide -review"
+      ],
+      "urls": [
+        "https://ebs.publicnow.com/view/8EC356EA8BE10879B7270231B36DE164AADB8595"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html"
+      ],
+      "search_evidence": [
+        "bing-html:u.s. marines corps (via public) / guidance for the fielding ... publicnow.com https://ebs.publicnow.com › view sep 3, 2025 · reference (d) will serve as the official employment guidance and this first pamphlet is to serve as an initial orientation ... read more"
+      ],
+      "first_seen": "2026-11-24T14:18:36Z",
+      "last_attempt": "2026-12-27T11:09:59Z",
+      "last_attempt_epoch": 1798369799.4962049,
+      "attempts": 11,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798542599.4962049
+    },
+    {
+      "domain": "findby.co.kr",
+      "platform": "twitter",
+      "queries": [
+        "\"twitter 뷰어\" \"로그인 없이\""
+      ],
+      "urls": [
+        "https://findby.co.kr/search/34377"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html"
+      ],
+      "search_evidence": [
+        "bing-html:34377 , 대전광역시 대덕구 오정동 우편번호 findby.co.kr https://findby.co.kr › search 34377 🍀 34377 의 우편주소 총 27건 이 검색 되었습니다. 도로명주소의 우편번호 또는 영문주소, 지번주소를 찾으실 수 있으며, 상세 ..."
+      ],
+      "first_seen": "2026-11-15T11:31:18Z",
+      "last_attempt": "2026-12-27T11:09:59Z",
+      "last_attempt_epoch": 1798369799.4962049,
+      "attempts": 12,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798542599.4962049
+    },
+    {
+      "domain": "www.yelp.com",
+      "platform": "twitter",
+      "queries": [
+        "\"tweet browser\" \"without login\" -news -article -guide -review"
+      ],
+      "urls": [
+        "https://www.yelp.com/search?find_desc=Hotels&find_loc=Bellevue%2C%2BWA&msockid=0449c3dd0847619e3d7cdbe509ae607a"
+      ],
+      "sources": [],
+      "providers": [
+        "bing-html"
+      ],
+      "search_evidence": [
+        "bing-html:top 10 best hotels in bellevue, wa - (2026 guide) - yelp yelp.com https://www.yelp.com › search located literally a stone's throw from seatac, the hilton seattle is one of the largest hotels in the airport vicinity. they are also a ... read more reviews: 1.6k"
+      ],
+      "first_seen": "2026-12-23T10:56:48Z",
+      "last_attempt": "2026-12-27T11:09:59Z",
+      "last_attempt_epoch": 1798369799.4962049,
+      "attempts": 3,
+      "status": "challenge_blocked",
+      "last_reason": "challenge/parked page detected",
+      "discovery_score": 8,
+      "next_retry_epoch": 1798542599.4962049
+    },
+    {
       "domain": "ojs.aaai.org",
       "platform": "tumblr",
       "queries": [
@@ -1810,81 +1894,6 @@
       "next_retry_epoch": 1798541094.2633305
     },
     {
-      "domain": "ebs.publicnow.com",
-      "platform": "tumblr",
-      "queries": [
-        "\"Tumblr mirror\" \"without login\" -news -article -guide -review"
-      ],
-      "urls": [
-        "https://ebs.publicnow.com/view/8EC356EA8BE10879B7270231B36DE164AADB8595"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:u.s. marines corps (via public) / guidance for the fielding ... publicnow.com https://ebs.publicnow.com › view sep 3, 2025 · reference (d) will serve as the official employment guidance and this first pamphlet is to serve as an initial orientation ... read more"
-      ],
-      "first_seen": "2026-11-24T14:18:36Z",
-      "last_attempt": "2026-12-25T11:07:39Z",
-      "last_attempt_epoch": 1798196859.1868715,
-      "attempts": 10,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798369659.1868715
-    },
-    {
-      "domain": "findby.co.kr",
-      "platform": "twitter",
-      "queries": [
-        "\"twitter 뷰어\" \"로그인 없이\""
-      ],
-      "urls": [
-        "https://findby.co.kr/search/34377"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:34377 , 대전광역시 대덕구 오정동 우편번호 findby.co.kr https://findby.co.kr › search 34377 🍀 34377 의 우편주소 총 27건 이 검색 되었습니다. 도로명주소의 우편번호 또는 영문주소, 지번주소를 찾으실 수 있으며, 상세 ..."
-      ],
-      "first_seen": "2026-11-15T11:31:18Z",
-      "last_attempt": "2026-12-25T11:07:39Z",
-      "last_attempt_epoch": 1798196859.1868715,
-      "attempts": 11,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798369659.1868715
-    },
-    {
-      "domain": "www.yelp.com",
-      "platform": "twitter",
-      "queries": [
-        "\"tweet browser\" \"without login\" -news -article -guide -review"
-      ],
-      "urls": [
-        "https://www.yelp.com/search?find_desc=Hotels&find_loc=Bellevue%2C%2BWA&msockid=0449c3dd0847619e3d7cdbe509ae607a"
-      ],
-      "sources": [],
-      "providers": [
-        "bing-html"
-      ],
-      "search_evidence": [
-        "bing-html:top 10 best hotels in bellevue, wa - (2026 guide) - yelp yelp.com https://www.yelp.com › search located literally a stone's throw from seatac, the hilton seattle is one of the largest hotels in the airport vicinity. they are also a ... read more reviews: 1.6k"
-      ],
-      "first_seen": "2026-12-23T10:56:48Z",
-      "last_attempt": "2026-12-25T11:07:39Z",
-      "last_attempt_epoch": 1798196859.1868715,
-      "attempts": 2,
-      "status": "challenge_blocked",
-      "last_reason": "challenge/parked page detected",
-      "discovery_score": 8,
-      "next_retry_epoch": 1798369659.1868715
-    },
-    {
       "domain": "www.51wendang.com",
       "platform": "tumblr",
       "queries": [
@@ -1935,48 +1944,14 @@
       "next_retry_epoch": 1798541382.5434968
     }
   ],
-  "near_miss_count": 9,
+  "near_miss_count": 2,
   "top_near_misses": [
     {
-      "domain": "www.britannica.com",
-      "platform": "reddit",
-      "discovery_score": 16,
-      "validation_score": 0,
-      "reason": "page unavailable",
-      "status": "forbidden",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 16
-      }
-    },
-    {
-      "domain": "www.wikiwand.com",
+      "domain": "shadowly.app",
       "platform": "twitter",
-      "discovery_score": 16,
-      "validation_score": 0,
-      "reason": "page unavailable",
-      "status": "forbidden",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 16
-      }
-    },
-    {
-      "domain": "viewtweets.com",
-      "platform": "twitter",
-      "discovery_score": 14,
-      "validation_score": 24,
-      "reason": "platform=twitter/x; service=viewer; identity=tweet/tweets/profile/post/posts/timeline; search_intent=2; providers=1; queries=2",
+      "discovery_score": 12,
+      "validation_score": 23,
+      "reason": "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1",
       "status": "search_strong_but_page_unverified",
       "evidence": {
         "platform_hits": [
@@ -1994,12 +1969,12 @@
           "viewer"
         ],
         "header_identity_hits": [
-          "tweet",
           "tweets",
           "profile",
           "post",
           "posts",
-          "timeline"
+          "handle",
+          "media"
         ],
         "body_service_hits": [
           "viewer",
@@ -2011,7 +1986,8 @@
           "profile",
           "post",
           "posts",
-          "timeline"
+          "handle",
+          "media"
         ],
         "service_hits": [
           "viewer",
@@ -2023,200 +1999,147 @@
           "profile",
           "post",
           "posts",
-          "timeline"
+          "handle",
+          "media"
         ],
         "ui_signal": true,
-        "inputs": 2,
-        "forms": 2,
-        "buttons": 2,
-        "article_count": 2,
+        "inputs": 41,
+        "forms": 8,
+        "buttons": 69,
+        "article_count": 1,
         "article_structure_hint": true,
-        "interactive_target_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [
-          "how to "
-        ],
-        "editorial_marker_hits": [
-          "author"
-        ],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
-        "header_service_identity_hint": true,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 2,
-        "query_intent_hits": 2,
-        "search_signal_hits": 4,
-        "strong_search_evidence_hint": true,
-        "search_provider_hits": [
-          "bing-rss"
-        ],
-        "distinct_queries": 2,
-        "search_providers": [
-          "bing-rss"
-        ],
-        "search_evidence": [
-          "bing-rss:twitter viewer: read tweets without an account | viewtweets paste the link of a tweet and read it on a clean page: text, photos and video, without a login and without the app. a simple twitter viewer for x links.",
-          "bing-rss:twitter viewer: read tweets without an account | viewtweets twitter viewer paste the link of a post on x. read it here, without an account and without the rest of the feed."
-        ],
-        "trusted_sources": [],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [
-          "twitter",
-          "tweet"
-        ],
-        "runtime_service_hits": [
-          "viewer"
-        ],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": true,
-        "positive_frontend_signals": 3,
-        "tool_signal_hits": [],
-        "editorial_signal_count": 2,
-        "internal_routes_checked": 1,
-        "query_urls": [
-          "https://viewtweets.com/"
-        ],
-        "discovery_score": 14
-      }
-    },
-    {
-      "domain": "findby.co.kr",
-      "platform": "tumblr",
-      "discovery_score": 14,
-      "validation_score": 0,
-      "reason": "page unavailable",
-      "status": "forbidden",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss",
-          "bing-html"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 14
-      }
-    },
-    {
-      "domain": "blog.octobrowser.net",
-      "platform": "reddit",
-      "discovery_score": 13,
-      "validation_score": 0,
-      "reason": "challenge/parked page detected",
-      "status": "challenge_blocked",
-      "evidence": {
-        "discovery_score": 13
-      }
-    },
-    {
-      "domain": "tv.yandex.com",
-      "platform": "twitter",
-      "discovery_score": 12,
-      "validation_score": 0,
-      "reason": "challenge/parked page detected",
-      "status": "challenge_blocked",
-      "evidence": {
-        "discovery_score": 12
-      }
-    },
-    {
-      "domain": "wenku.baidu.com",
-      "platform": "tumblr",
-      "discovery_score": 12,
-      "validation_score": 0,
-      "reason": "page unavailable",
-      "status": "forbidden",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-html"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 12
-      }
-    },
-    {
-      "domain": "bridgly.app",
-      "platform": "reddit",
-      "discovery_score": 10,
-      "validation_score": 23,
-      "reason": "platform=reddit; service=viewer; identity=subreddit/subreddits/comment/comments/post/posts/user/profile/thread; search_intent=1; providers=1; queries=1",
-      "status": "search_strong_but_page_unverified",
-      "evidence": {
-        "platform_hits": [
-          "reddit"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [
-          "reddit"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [
-          "viewer"
-        ],
-        "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "body_service_hits": [
-          "viewer",
-          "browser"
-        ],
-        "body_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "service_hits": [
-          "viewer",
-          "browser"
-        ],
-        "identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "ui_signal": true,
-        "inputs": 4,
-        "forms": 4,
-        "buttons": 18,
-        "article_count": 0,
-        "article_structure_hint": false,
         "interactive_target_hits": [
-          "reddit"
+          "username",
+          "profile",
+          "handle",
+          "twitter"
         ],
-        "service_path_hint": false,
+        "service_path_hint": true,
         "host_service_hint": false,
         "content_path_hint": false,
         "content_title_hits": [
           "what is ",
           "how to "
         ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "service_kind": "viewer/frontend+tool",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 1,
+        "query_intent_hits": 1,
+        "search_signal_hits": 2,
+        "strong_search_evidence_hint": true,
+        "search_provider_hits": [
+          "bing-rss"
+        ],
+        "distinct_queries": 1,
+        "search_providers": [
+          "bing-rss"
+        ],
+        "search_evidence": [
+          "bing-rss:twitter viewer: see tweets & media without an account | shadowly view a public twitter (x) profile without signing in: bio, counts, tweets, reposts, photos and videos. the newest item in each tab is free."
+        ],
+        "trusted_sources": [],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "twitter"
+        ],
+        "runtime_service_hits": [
+          "viewer"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "editorial_signal_count": 2,
+        "internal_routes_checked": 3,
+        "query_urls": [
+          "https://shadowly.app/en/twitter-viewer"
+        ],
+        "discovery_score": 12
+      }
+    },
+    {
+      "domain": "twipeek.com",
+      "platform": "twitter",
+      "discovery_score": 10,
+      "validation_score": 23,
+      "reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
+      "status": "search_strong_but_page_unverified",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "twitter"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "tweet",
+          "tweets",
+          "profile",
+          "posts",
+          "media"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "body_identity_hits": [
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "frontend",
+          "browser"
+        ],
+        "identity_hits": [
+          "tweet",
+          "tweets",
+          "user",
+          "profile",
+          "post",
+          "posts",
+          "timeline",
+          "media"
+        ],
+        "ui_signal": true,
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 16,
+        "article_count": 25,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "user",
+          "profile",
+          "paste"
+        ],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
         "editorial_marker_hits": [],
         "non_frontend_service_hits": [],
         "service_kind": "viewer/frontend",
@@ -2235,146 +2158,28 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:free reddit comment viewer (no login) — bridgly free reddit comment viewer paste the link of a reddit post to read it with its comments, scores and authors on one clean page, without logging in. skip the app prompts and the endless scrolling, then copy the whole thread as json to save it or summarize it with ai."
+          "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
+          "twitter"
         ],
         "runtime_service_hits": [
           "viewer",
-          "browser"
+          "frontend"
         ],
         "runtime_framework_hits": [],
         "runtime_service_hint": true,
         "positive_frontend_signals": 4,
         "tool_signal_hits": [
-          "tracker"
-        ],
-        "editorial_signal_count": 2,
-        "internal_routes_checked": 3,
-        "query_urls": [
-          "https://bridgly.app/free-tools/reddit-comment-viewer"
-        ],
-        "discovery_score": 10
-      }
-    },
-    {
-      "domain": "www.wappkit.com",
-      "platform": "reddit",
-      "discovery_score": 10,
-      "validation_score": 23,
-      "reason": "platform=reddit; service=viewer/browser/reader; identity=subreddit/subreddits/thread; search_intent=1; providers=1; queries=1",
-      "status": "search_strong_but_page_unverified",
-      "evidence": {
-        "platform_hits": [
-          "reddit"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [
-          "redlib"
-        ],
-        "header_platform_hits": [
-          "reddit"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [
-          "viewer",
-          "browser",
-          "reader"
-        ],
-        "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "thread"
-        ],
-        "body_service_hits": [
-          "viewer",
-          "browser",
-          "reader"
-        ],
-        "body_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "service_hits": [
-          "viewer",
-          "browser",
-          "reader"
-        ],
-        "identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "ui_signal": true,
-        "inputs": 8,
-        "forms": 4,
-        "buttons": 79,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [
-          "best "
-        ],
-        "editorial_marker_hits": [
-          "author"
-        ],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
-        "header_service_identity_hint": true,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 1,
-        "query_intent_hits": 1,
-        "search_signal_hits": 2,
-        "strong_search_evidence_hint": true,
-        "search_provider_hits": [
-          "bing-rss"
-        ],
-        "distinct_queries": 1,
-        "search_providers": [
-          "bing-rss"
-        ],
-        "search_evidence": [
-          "bing-rss:how to browse reddit without an account or logging in (2026) five ways to browse public reddit without an account in 2026, from direct urls and rss to a free reader extension for chrome, edge, and firefox."
-        ],
-        "trusted_sources": [],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [
-          "browser"
-        ],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 6,
-        "tool_signal_hits": [
           "analytics"
         ],
-        "editorial_signal_count": 2,
-        "internal_routes_checked": 3,
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
         "query_urls": [
-          "https://www.wappkit.com/blog/browse-reddit-without-account-2025"
+          "https://twipeek.com/"
         ],
         "discovery_score": 10
       }
@@ -2386,161 +2191,23 @@
   "append_only": true,
   "output_preserved": true,
   "rejection_reason_counts": {
-    "page unavailable": 15,
-    "platform=twitter/x; service=viewer; identity=tweet/tweets/profile/post/posts/timeline; search_intent=2; providers=1; queries=2": 1,
-    "challenge/parked page detected": 8,
-    "article/content page, not a frontend endpoint": 7,
-    "platform=reddit; service=viewer; identity=subreddit/subreddits/comment/comments/post/posts/user/profile/thread; search_intent=1; providers=1; queries=1": 1,
-    "platform=reddit; service=viewer/browser/reader; identity=subreddit/subreddits/thread; search_intent=1; providers=1; queries=1": 1,
-    "platform=reddit; service=-; identity=subreddit; search_intent=0; providers=0; queries=1": 1,
-    "platform=-; service=-; identity=posts; search_intent=0; providers=0; queries=1": 1,
-    "platform=-; service=-; identity=blog; search_intent=0; providers=0; queries=1": 1,
-    "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=0": 3,
-    "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=0": 1
+    "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1": 1,
+    "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1": 1,
+    "challenge/parked page detected": 4,
+    "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=0": 4,
+    "page unavailable": 5,
+    "platform=-; service=browser; identity=user; search_intent=0; providers=0; queries=0": 1,
+    "article/content page, not a frontend endpoint": 2
   },
   "search_strategy": "maintained registries + curated alternative-frontends sources + GitHub + bounded rotated Bing RSS search + same-engine HTML fallback + parallel page validation",
   "candidates": [
     {
-      "domain": "tryadlicio.com",
-      "platform": "reddit",
-      "accepted": true,
-      "score": 27,
-      "query_count": 2,
-      "final_url": "https://tryadlicio.com/tools/reddit-viewer",
-      "evidence": {
-        "platform_hits": [
-          "reddit"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [
-          "reddit"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [
-          "viewer",
-          "mirror"
-        ],
-        "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile"
-        ],
-        "body_service_hits": [
-          "viewer",
-          "browser",
-          "visor",
-          "visualizador"
-        ],
-        "body_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "service_hits": [
-          "viewer",
-          "mirror",
-          "visor",
-          "visualizador",
-          "browser"
-        ],
-        "identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "ui_signal": true,
-        "inputs": 3,
-        "forms": 3,
-        "buttons": 9,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [
-          "username",
-          "profile",
-          "post"
-        ],
-        "service_path_hint": true,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [
-          "how to "
-        ],
-        "editorial_marker_hits": [],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
-        "header_service_identity_hint": true,
-        "single_query_service_ok": true,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 1,
-        "query_intent_hits": 2,
-        "search_signal_hits": 3,
-        "strong_search_evidence_hint": true,
-        "search_provider_hits": [
-          "bing-rss"
-        ],
-        "distinct_queries": 2,
-        "search_providers": [
-          "bing-rss"
-        ],
-        "search_evidence": [
-          "Web-verified viewer seed: https://tryadlicio.com/tools/reddit-viewer",
-          "bing-rss:reddit viewer: browse any subreddit, post or profile, no login free reddit viewer. read any public subreddit, post with comments, or user profile without a reddit account or app. search comments and export csv."
-        ],
-        "trusted_sources": [
-          "Web-verified seed 2026-10-03"
-        ],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
-        ],
-        "runtime_service_hits": [
-          "viewer",
-          "browser"
-        ],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": true,
-        "positive_frontend_signals": 5,
-        "tool_signal_hits": [
-          "analyzer",
-          "statistics"
-        ],
-        "editorial_signal_count": 1,
-        "internal_routes_checked": 2,
-        "query_urls": [
-          "https://tryadlicio.com/tools/reddit-viewer"
-        ],
-        "discovery_score": 19
-      },
-      "reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=1; providers=1; queries=2",
-      "error": ""
-    },
-    {
       "domain": "viewanonymous.com",
       "platform": "reddit",
       "accepted": true,
-      "score": 26,
-      "query_count": 1,
-      "final_url": "https://viewanonymous.com/tools/reddit/anonymous/",
+      "score": 23,
+      "query_count": 0,
+      "final_url": "https://viewanonymous.com/tools/reddit/link/",
       "evidence": {
         "platform_hits": [
           "reddit"
@@ -2563,11 +2230,14 @@
           "browser"
         ],
         "body_identity_hits": [
-          "subreddits",
+          "subreddit",
+          "comment",
           "comments",
+          "post",
           "posts",
           "user",
-          "profile"
+          "profile",
+          "thread"
         ],
         "service_hits": [
           "viewer",
@@ -2575,20 +2245,22 @@
           "browser"
         ],
         "identity_hits": [
-          "subreddits",
+          "subreddit",
+          "comment",
           "comments",
+          "post",
           "posts",
           "user",
-          "profile"
+          "profile",
+          "thread"
         ],
         "ui_signal": true,
         "inputs": 4,
         "forms": 0,
-        "buttons": 23,
+        "buttons": 20,
         "article_count": 1,
         "article_structure_hint": true,
         "interactive_target_hits": [
-          "username",
           "user",
           "reddit",
           "paste"
@@ -2603,21 +2275,17 @@
         "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
-        "search_intent_hits": 2,
-        "query_intent_hits": 1,
-        "search_signal_hits": 3,
+        "search_intent_hits": 1,
+        "query_intent_hits": 0,
+        "search_signal_hits": 1,
         "strong_search_evidence_hint": true,
         "search_provider_hits": [
-          "Web-verified viewer seed",
-          "bing-rss"
+          "Web-verified viewer seed"
         ],
-        "distinct_queries": 1,
-        "search_providers": [
-          "bing-rss"
-        ],
+        "distinct_queries": 0,
+        "search_providers": [],
         "search_evidence": [
-          "Web-verified viewer seed: https://viewanonymous.com/tools/reddit/link/",
-          "bing-rss:reddit anonymous viewer – browse reddit privately online why choose our reddit anonymous viewer? our tool provides the most private way to browse reddit content without leaving any trace. whether you're exploring posts, subreddits, or valuing your privacy, we make anonymous viewing simple and efficient."
+          "Web-verified viewer seed: https://viewanonymous.com/tools/reddit/link/"
         ],
         "trusted_sources": [
           "Web-verified seed 2026-10-03"
@@ -2636,18 +2304,16 @@
         "runtime_service_hint": true,
         "positive_frontend_signals": 5,
         "tool_signal_hits": [
-          "tracking",
-          "statistics"
+          "tracking"
         ],
         "editorial_signal_count": 0,
         "internal_routes_checked": 0,
         "query_urls": [
-          "https://viewanonymous.com/tools/reddit/link/",
-          "https://viewanonymous.com/tools/reddit/anonymous/"
+          "https://viewanonymous.com/tools/reddit/link/"
         ],
-        "discovery_score": 13
+        "discovery_score": 7
       },
-      "reason": "platform=reddit; service=viewer; identity=comments/posts; search_intent=2; providers=2; queries=1",
+      "reason": "platform=reddit; service=viewer; identity=comments/posts; search_intent=1; providers=1; queries=0",
       "error": ""
     },
     {
@@ -2781,6 +2447,344 @@
         "discovery_score": 6
       },
       "reason": "platform=twitter/x; service=viewer; identity=tweet/tweets/user/profile/post/posts/handle/media; search_intent=0; providers=0; queries=0",
+      "error": ""
+    },
+    {
+      "domain": "www.tumviews.com",
+      "platform": "tumblr",
+      "accepted": true,
+      "score": 24,
+      "query_count": 0,
+      "final_url": "https://www.tumviews.com/",
+      "evidence": {
+        "platform_hits": [
+          "tumblr"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "tumblr"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer",
+          "browser",
+          "gallery"
+        ],
+        "header_identity_hits": [
+          "blogs"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser",
+          "slideshow",
+          "reader",
+          "gallery"
+        ],
+        "body_identity_hits": [
+          "blog",
+          "blogs",
+          "post",
+          "posts",
+          "profile",
+          "tag"
+        ],
+        "service_hits": [
+          "viewer",
+          "browser",
+          "slideshow",
+          "reader",
+          "gallery"
+        ],
+        "identity_hits": [
+          "blog",
+          "blogs",
+          "post",
+          "posts",
+          "profile",
+          "avatar",
+          "tag"
+        ],
+        "ui_signal": true,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": true,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [
+          "published"
+        ],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 0,
+        "search_signal_hits": 0,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 0,
+        "search_providers": [],
+        "search_evidence": [
+          "Web-verified viewer seed: https://www.tumviews.com/"
+        ],
+        "trusted_sources": [
+          "Web-verified seed 2026-10-03"
+        ],
+        "fetch_via": "jina",
+        "fetch_status_code": null,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 5,
+        "tool_signal_hits": [
+          "analytics",
+          "statistics"
+        ],
+        "editorial_signal_count": 1,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://www.tumviews.com/"
+        ],
+        "discovery_score": 6
+      },
+      "reason": "platform=tumblr; service=viewer/browser/gallery; identity=blogs; search_intent=0; providers=0; queries=0",
+      "error": ""
+    },
+    {
+      "domain": "tryadlicio.com",
+      "platform": "reddit",
+      "accepted": true,
+      "score": 21,
+      "query_count": 0,
+      "final_url": "https://tryadlicio.com/tools/reddit-viewer",
+      "evidence": {
+        "platform_hits": [
+          "reddit"
+        ],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "reddit"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer",
+          "mirror"
+        ],
+        "header_identity_hits": [
+          "subreddit",
+          "subreddits",
+          "comment",
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "browser",
+          "visor",
+          "visualizador"
+        ],
+        "body_identity_hits": [
+          "subreddit",
+          "subreddits",
+          "comment",
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile",
+          "thread"
+        ],
+        "service_hits": [
+          "viewer",
+          "mirror",
+          "visor",
+          "visualizador",
+          "browser"
+        ],
+        "identity_hits": [
+          "subreddit",
+          "subreddits",
+          "comment",
+          "comments",
+          "post",
+          "posts",
+          "user",
+          "profile",
+          "thread"
+        ],
+        "ui_signal": true,
+        "inputs": 3,
+        "forms": 3,
+        "buttons": 9,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [
+          "username",
+          "profile",
+          "post"
+        ],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [
+          "how to "
+        ],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 0,
+        "search_signal_hits": 0,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 0,
+        "search_providers": [],
+        "search_evidence": [
+          "Web-verified viewer seed: https://tryadlicio.com/tools/reddit-viewer"
+        ],
+        "trusted_sources": [
+          "Web-verified seed 2026-10-03"
+        ],
+        "fetch_via": "direct",
+        "fetch_status_code": 200,
+        "runtime_platform_hits": [
+          "reddit",
+          "subreddit"
+        ],
+        "runtime_service_hits": [
+          "viewer",
+          "browser"
+        ],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 5,
+        "tool_signal_hits": [
+          "analyzer",
+          "statistics"
+        ],
+        "editorial_signal_count": 1,
+        "internal_routes_checked": 2,
+        "query_urls": [
+          "https://tryadlicio.com/tools/reddit-viewer"
+        ],
+        "discovery_score": 5
+      },
+      "reason": "platform=reddit; service=viewer/mirror; identity=subreddit/subreddits/comment/comments/post/posts/user/profile; search_intent=0; providers=0; queries=0",
+      "error": ""
+    },
+    {
+      "domain": "ilo.so",
+      "platform": "twitter",
+      "accepted": true,
+      "score": 17,
+      "query_count": 0,
+      "final_url": "https://ilo.so/twitter-viewer",
+      "evidence": {
+        "platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
+        "header_platform_hits": [
+          "twitter",
+          "x"
+        ],
+        "header_brand_hits": [],
+        "header_service_hits": [
+          "viewer"
+        ],
+        "header_identity_hits": [
+          "profile",
+          "post",
+          "posts"
+        ],
+        "body_service_hits": [
+          "viewer",
+          "reader"
+        ],
+        "body_identity_hits": [
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "service_hits": [
+          "viewer",
+          "reader"
+        ],
+        "identity_hits": [
+          "profile",
+          "post",
+          "posts",
+          "handle",
+          "media"
+        ],
+        "ui_signal": false,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": true,
+        "host_service_hint": false,
+        "content_path_hint": false,
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": true,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 0,
+        "search_signal_hits": 0,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 0,
+        "search_providers": [],
+        "search_evidence": [
+          "Web-verified viewer seed: https://ilo.so/twitter-viewer"
+        ],
+        "trusted_sources": [
+          "Web-verified seed 2026-10-03"
+        ],
+        "fetch_via": "jina",
+        "fetch_status_code": null,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 2,
+        "tool_signal_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://ilo.so/twitter-viewer"
+        ],
+        "discovery_score": 5
+      },
+      "reason": "platform=twitter/x; service=viewer; identity=profile/post/posts; search_intent=0; providers=0; queries=0",
       "error": ""
     },
     {
@@ -3093,50 +3097,12 @@
       "error": ""
     },
     {
-      "domain": "www.britannica.com",
-      "platform": "reddit",
-      "accepted": false,
-      "score": 0,
-      "query_count": 12,
-      "final_url": "https://www.britannica.com/",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 16
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "www.wikiwand.com",
+      "domain": "shadowly.app",
       "platform": "twitter",
       "accepted": false,
-      "score": 0,
-      "query_count": 14,
-      "final_url": "https://www.wikiwand.com/",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 16
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "viewtweets.com",
-      "platform": "twitter",
-      "accepted": false,
-      "score": 24,
-      "query_count": 2,
-      "final_url": "https://viewtweets.com/",
+      "score": 23,
+      "query_count": 1,
+      "final_url": "https://shadowly.app/en/twitter-viewer",
       "evidence": {
         "platform_hits": [
           "twitter",
@@ -3153,12 +3119,12 @@
           "viewer"
         ],
         "header_identity_hits": [
-          "tweet",
           "tweets",
           "profile",
           "post",
           "posts",
-          "timeline"
+          "handle",
+          "media"
         ],
         "body_service_hits": [
           "viewer",
@@ -3170,7 +3136,8 @@
           "profile",
           "post",
           "posts",
-          "timeline"
+          "handle",
+          "media"
         ],
         "service_hits": [
           "viewer",
@@ -3182,225 +3149,22 @@
           "profile",
           "post",
           "posts",
-          "timeline"
+          "handle",
+          "media"
         ],
         "ui_signal": true,
-        "inputs": 2,
-        "forms": 2,
-        "buttons": 2,
-        "article_count": 2,
+        "inputs": 41,
+        "forms": 8,
+        "buttons": 69,
+        "article_count": 1,
         "article_structure_hint": true,
-        "interactive_target_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [
-          "how to "
-        ],
-        "editorial_marker_hits": [
-          "author"
-        ],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
-        "header_service_identity_hint": true,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 2,
-        "query_intent_hits": 2,
-        "search_signal_hits": 4,
-        "strong_search_evidence_hint": true,
-        "search_provider_hits": [
-          "bing-rss"
-        ],
-        "distinct_queries": 2,
-        "search_providers": [
-          "bing-rss"
-        ],
-        "search_evidence": [
-          "bing-rss:twitter viewer: read tweets without an account | viewtweets paste the link of a tweet and read it on a clean page: text, photos and video, without a login and without the app. a simple twitter viewer for x links.",
-          "bing-rss:twitter viewer: read tweets without an account | viewtweets twitter viewer paste the link of a post on x. read it here, without an account and without the rest of the feed."
-        ],
-        "trusted_sources": [],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [
-          "twitter",
-          "tweet"
-        ],
-        "runtime_service_hits": [
-          "viewer"
-        ],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": true,
-        "positive_frontend_signals": 3,
-        "tool_signal_hits": [],
-        "editorial_signal_count": 2,
-        "internal_routes_checked": 1,
-        "query_urls": [
-          "https://viewtweets.com/"
-        ],
-        "discovery_score": 14
-      },
-      "reason": "platform=twitter/x; service=viewer; identity=tweet/tweets/profile/post/posts/timeline; search_intent=2; providers=1; queries=2",
-      "error": ""
-    },
-    {
-      "domain": "findby.co.kr",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 2,
-      "final_url": "https://findby.co.kr/",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-rss",
-          "bing-html"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 14
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "blog.octobrowser.net",
-      "platform": "reddit",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://blog.octobrowser.net/anonymous-reddit-browsing-how-to-go-incognito-on-reddit",
-      "evidence": {
-        "discovery_score": 13
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "myanimelist.net",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 2,
-      "final_url": "https://myanimelist.net/",
-      "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [
-          "top "
-        ],
-        "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": true,
-        "discovery_score": 12
-      },
-      "reason": "article/content page, not a frontend endpoint",
-      "error": ""
-    },
-    {
-      "domain": "tv.yandex.com",
-      "platform": "twitter",
-      "accepted": false,
-      "score": 0,
-      "query_count": 2,
-      "final_url": "https://tv.yandex.com/showcaptchafast?d=3A579C3ABDA7FB1101B53AEEE8B52172FDF81BE78990554FC213E3362F01975F5905B429883FDE4AC5CAAC431519895C2C5A65B05C3D&retpath=aHR0cHM6Ly90di55YW5kZXguY29tL3NlYXJjaD90ZXh0PSVEOSU4MiVEOCVCNSVEOCVBOSUyQiVEOCVCOSVEOCVCNCVEOSU4MiUyQiVEOCVBNyVEOSU4NCVEOSU4NSVEOSU4OCVEOSU4MiVEOCVCOSUyQiVEOCVBNyVEOSU4NCVEOCVCMSVEOCVCMyVEOSU4NSVEOSU4QSZscj0yMTIwNg%2C%2C_b8e6a37e2bfe1f0fe66600c04f642289&s=25f382e5138a199285b5ba8bb21baa6e",
-      "evidence": {
-        "discovery_score": 12
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "wenku.baidu.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 2,
-      "final_url": "https://wenku.baidu.com/",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-html"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
-        "discovery_score": 12
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "bridgly.app",
-      "platform": "reddit",
-      "accepted": false,
-      "score": 23,
-      "query_count": 1,
-      "final_url": "https://bridgly.app/free-tools/reddit-comment-viewer",
-      "evidence": {
-        "platform_hits": [
-          "reddit"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [
-          "reddit"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [
-          "viewer"
-        ],
-        "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "body_service_hits": [
-          "viewer",
-          "browser"
-        ],
-        "body_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "service_hits": [
-          "viewer",
-          "browser"
-        ],
-        "identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
-          "user",
-          "profile",
-          "thread"
-        ],
-        "ui_signal": true,
-        "inputs": 4,
-        "forms": 4,
-        "buttons": 18,
-        "article_count": 0,
-        "article_structure_hint": false,
         "interactive_target_hits": [
-          "reddit"
+          "username",
+          "profile",
+          "handle",
+          "twitter"
         ],
-        "service_path_hint": false,
+        "service_path_hint": true,
         "host_service_hint": false,
         "content_path_hint": false,
         "content_title_hits": [
@@ -3408,8 +3172,11 @@
           "how to "
         ],
         "editorial_marker_hits": [],
-        "non_frontend_service_hits": [],
-        "service_kind": "viewer/frontend",
+        "non_frontend_service_hits": [
+          "analyzer",
+          "profile analyzer"
+        ],
+        "service_kind": "viewer/frontend+tool",
         "header_service_identity_hint": true,
         "single_query_service_ok": false,
         "header_verified_search_service_ok": false,
@@ -3425,112 +3192,107 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:free reddit comment viewer (no login) — bridgly free reddit comment viewer paste the link of a reddit post to read it with its comments, scores and authors on one clean page, without logging in. skip the app prompts and the endless scrolling, then copy the whole thread as json to save it or summarize it with ai."
+          "bing-rss:twitter viewer: see tweets & media without an account | shadowly view a public twitter (x) profile without signing in: bio, counts, tweets, reposts, photos and videos. the newest item in each tab is free."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
+          "twitter"
         ],
         "runtime_service_hits": [
-          "viewer",
-          "browser"
+          "viewer"
         ],
         "runtime_framework_hits": [],
         "runtime_service_hint": true,
         "positive_frontend_signals": 4,
         "tool_signal_hits": [
-          "tracker"
+          "analyzer",
+          "profile analyzer"
         ],
         "editorial_signal_count": 2,
         "internal_routes_checked": 3,
         "query_urls": [
-          "https://bridgly.app/free-tools/reddit-comment-viewer"
+          "https://shadowly.app/en/twitter-viewer"
         ],
-        "discovery_score": 10
+        "discovery_score": 12
       },
-      "reason": "platform=reddit; service=viewer; identity=subreddit/subreddits/comment/comments/post/posts/user/profile/thread; search_intent=1; providers=1; queries=1",
+      "reason": "platform=twitter/x; service=viewer; identity=tweets/profile/post/posts/handle/media; search_intent=1; providers=1; queries=1",
       "error": ""
     },
     {
-      "domain": "www.wappkit.com",
-      "platform": "reddit",
+      "domain": "twipeek.com",
+      "platform": "twitter",
       "accepted": false,
       "score": 23,
       "query_count": 1,
-      "final_url": "https://www.wappkit.com/",
+      "final_url": "https://twipeek.com/",
       "evidence": {
         "platform_hits": [
-          "reddit"
+          "twitter",
+          "x"
         ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [
-          "redlib"
-        ],
+        "twitter_x_context_ok": true,
+        "brand_hits": [],
         "header_platform_hits": [
-          "reddit"
+          "twitter"
         ],
         "header_brand_hits": [],
         "header_service_hits": [
-          "viewer",
-          "browser",
-          "reader"
+          "viewer"
         ],
         "header_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "thread"
+          "tweet",
+          "tweets",
+          "profile",
+          "posts",
+          "media"
         ],
         "body_service_hits": [
           "viewer",
-          "browser",
-          "reader"
+          "browser"
         ],
         "body_identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
+          "tweets",
           "user",
           "profile",
-          "thread"
+          "post",
+          "posts",
+          "timeline",
+          "media"
         ],
         "service_hits": [
           "viewer",
-          "browser",
-          "reader"
+          "frontend",
+          "browser"
         ],
         "identity_hits": [
-          "subreddit",
-          "subreddits",
-          "comment",
-          "comments",
-          "post",
-          "posts",
+          "tweet",
+          "tweets",
           "user",
           "profile",
-          "thread"
+          "post",
+          "posts",
+          "timeline",
+          "media"
         ],
         "ui_signal": true,
-        "inputs": 8,
-        "forms": 4,
-        "buttons": 79,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
+        "inputs": 9,
+        "forms": 1,
+        "buttons": 16,
+        "article_count": 25,
+        "article_structure_hint": true,
+        "interactive_target_hits": [
+          "username",
+          "user",
+          "profile",
+          "paste"
+        ],
         "service_path_hint": false,
         "host_service_hint": false,
         "content_path_hint": false,
-        "content_title_hits": [
-          "best "
-        ],
-        "editorial_marker_hits": [
-          "author"
-        ],
+        "content_title_hits": [],
+        "editorial_marker_hits": [],
         "non_frontend_service_hits": [],
         "service_kind": "viewer/frontend",
         "header_service_identity_hint": true,
@@ -3548,499 +3310,138 @@
           "bing-rss"
         ],
         "search_evidence": [
-          "bing-rss:how to browse reddit without an account or logging in (2026) five ways to browse public reddit without an account in 2026, from direct urls and rss to a free reader extension for chrome, edge, and firefox."
-        ],
-        "trusted_sources": [],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [
-          "browser"
-        ],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 6,
-        "tool_signal_hits": [
-          "analytics"
-        ],
-        "editorial_signal_count": 2,
-        "internal_routes_checked": 3,
-        "query_urls": [
-          "https://www.wappkit.com/blog/browse-reddit-without-account-2025"
-        ],
-        "discovery_score": 10
-      },
-      "reason": "platform=reddit; service=viewer/browser/reader; identity=subreddit/subreddits/thread; search_intent=1; providers=1; queries=1",
-      "error": ""
-    },
-    {
-      "domain": "fotki.yandex.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://fotki.yandex.com/showcaptchafast?d=917D3F7AC99C0DA193877B4095689E63B8748088AB27131EC39DE617521DE56F4D5DBC6B5B21E0A5D302859CD69360D9B96C300BD40A&retpath=aHR0cHM6Ly9mb3RraS55YW5kZXguY29tL3NlYXJjaD90ZXh0PXglMkI3NSUyQnZjJTJCYmlvcyUyQiUyQmR1bXAmbHI9MjEyMDYmbWlzc3dvcmQ9MQ%2C%2C_6bd813a81ef6a2d614c5b88cbe770ca9&s=08d7cc87bb36854607aecc723745342e",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "ojs.aaai.org",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://ojs.aaai.org/",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "tv.yandex.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://tv.yandex.com/showcaptchafast?d=39CA0DA9A361655433852D0A55F8402CAE858B135DA8C69F9726B399954B3D09195BA11492D1742417D1F173F01A212BEBD0AB8EE96B&retpath=aHR0cHM6Ly90di55YW5kZXguY29tL3NlYXJjaD90ZXh0PSVEOSU4MiVEOCVCNSVEOCVBOSUyQiVEOCVCOSVEOCVCNCVEOSU4MiUyQiVEOCVBNyVEOSU4NCVEOSU4NSVEOSU4OCVEOSU4MiVEOCVCOSUyQiVEOCVBNyVEOSU4NCVEOCVCMSVEOCVCMyVEOSU4NSVEOSU4QSZscj0yMTQxNCZwPTA%2C_1d10d9895545b2e93f16d149818846ca&s=77b86a438d6ce832246a1b4103069bbc",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "wap.yandex.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://wap.yandex.com/showcaptchafast?d=5034881815EEBA8915898A8A3586699F3210B7A1F90789BABFB3FC36280A170BF9DEF091406007A20B9307BE3ADC27D03A7985518481&retpath=aHR0cHM6Ly93YXAueWFuZGV4LmNvbS9zZWFyY2g_dGV4dD0lRDklODUlRDklODglRDklODIlRDglQjklMkIlRDklODIlRDglQjUlRDglQTklMkIlRDglQjklRDglQjQlRDklODIlMkIlRDglQUMlRDklODUlRDklOEElRDglQjklMkIlMkIlRDglQTclRDklODQlRDklODUlRDglQjMlRDklODQlRDglQjMlRDklODQlRDglQTclRDglQUEmbHI9MjEyMDYmbWlzc3dvcmQ9MQ%2C%2C_9a973dbce4d1aa1662d530894f5a64f9&s=f85ea84112c53d0782b847b3498963a7",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "wap.yandex.com",
-      "platform": "twitter",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://wap.yandex.com/showcaptchafast?d=303E6DA03C32EA473AFE6AF26496E899AA5D8D48966FBCCE7D817CFB749729A6EC2968F055BFBD62CEF2E36B3A416CB96050E19BE8E4&retpath=aHR0cHM6Ly93YXAueWFuZGV4LmNvbS9zZWFyY2g_dGV4dD0lRDklODIlRDglQjUlRDglQTklMkIlRDglQjklRDglQjQlRDklODIlMkIlRDglQTclRDklODQlRDklODUlRDklODglRDklODIlRDglQjklMkIlRDglQTclRDklODQlRDglQTMlRDglQjUlRDklODQlRDklOEEmbHI9MjEyMDY%2C_fb34cedd195951981d9c24972482d2e1&s=041c9b52106024b11f8647f508a30689",
-      "evidence": {
-        "discovery_score": 8
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "redinfinite.com",
-      "platform": "reddit",
-      "accepted": false,
-      "score": 13,
-      "query_count": 1,
-      "final_url": "https://redinfinite.com/",
-      "evidence": {
-        "platform_hits": [
-          "reddit"
-        ],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [
-          "reddit"
-        ],
-        "header_brand_hits": [],
-        "header_service_hits": [],
-        "header_identity_hits": [
-          "subreddit"
-        ],
-        "body_service_hits": [],
-        "body_identity_hits": [
-          "subreddit"
-        ],
-        "service_hits": [],
-        "identity_hits": [
-          "subreddit"
-        ],
-        "ui_signal": true,
-        "inputs": 2,
-        "forms": 0,
-        "buttons": 8,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [
-          "user",
-          "subreddit"
-        ],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [],
-        "editorial_marker_hits": [],
-        "non_frontend_service_hits": [],
-        "service_kind": "unknown",
-        "header_service_identity_hint": false,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 0,
-        "query_intent_hits": 1,
-        "search_signal_hits": 1,
-        "strong_search_evidence_hint": false,
-        "search_provider_hits": [],
-        "distinct_queries": 1,
-        "search_providers": [
-          "bing-rss"
-        ],
-        "search_evidence": [
-          "bing-rss:redinfinite — infinite reddit scroller swipe through reddit like a feed. pick a subreddit and go — no account needed."
+          "bing-rss:twitter viewer – view tweets, profiles & media anonymously twitter viewer – view tweets, profiles & media anonymously inspect public account metrics — followers, posts, media count, verification, and account age at a glance."
         ],
         "trusted_sources": [],
         "fetch_via": "direct",
         "fetch_status_code": 200,
         "runtime_platform_hits": [
-          "reddit",
-          "subreddit"
+          "twitter"
         ],
-        "runtime_service_hits": [],
+        "runtime_service_hits": [
+          "viewer",
+          "frontend"
+        ],
         "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 1,
-        "tool_signal_hits": [],
-        "editorial_signal_count": 0,
-        "internal_routes_checked": 1,
-        "query_urls": [
-          "https://redinfinite.com/"
+        "runtime_service_hint": true,
+        "positive_frontend_signals": 4,
+        "tool_signal_hits": [
+          "analytics"
         ],
-        "discovery_score": 6
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://twipeek.com/"
+        ],
+        "discovery_score": 10
       },
-      "reason": "platform=reddit; service=-; identity=subreddit; search_intent=0; providers=0; queries=1",
+      "reason": "platform=twitter; service=viewer; identity=tweet/tweets/profile/posts/media; search_intent=1; providers=1; queries=1",
       "error": ""
     },
     {
-      "domain": "groups.able2know.org",
+      "domain": "ebs.publicnow.com",
       "platform": "tumblr",
       "accepted": false,
-      "score": 4,
+      "score": 0,
       "query_count": 1,
-      "final_url": "https://groups.able2know.org/xfamily/",
+      "final_url": "https://ebs.publicnow.com/view/8EC356EA8BE10879B7270231B36DE164AADB8595",
       "evidence": {
-        "platform_hits": [],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [],
-        "header_brand_hits": [],
-        "header_service_hits": [],
-        "header_identity_hits": [
-          "posts"
-        ],
-        "body_service_hits": [],
-        "body_identity_hits": [
-          "blog",
-          "post",
-          "posts",
-          "profile"
-        ],
-        "service_hits": [],
-        "identity_hits": [
-          "blog",
-          "post",
-          "posts",
-          "user",
-          "profile"
-        ],
-        "ui_signal": false,
-        "inputs": 12,
-        "forms": 2,
-        "buttons": 0,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [],
-        "editorial_marker_hits": [],
-        "non_frontend_service_hits": [],
-        "service_kind": "unknown",
-        "header_service_identity_hint": false,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 0,
-        "query_intent_hits": 1,
-        "search_signal_hits": 1,
-        "strong_search_evidence_hint": false,
-        "search_provider_hits": [],
-        "distinct_queries": 1,
-        "search_providers": [
-          "bing-html"
-        ],
-        "search_evidence": [
-          "bing-html:xfamily - able2know able2know.org https://groups.able2know.org › xfamily 2 set 2026 · xfamily log in new topics new posts xfamily"
-        ],
-        "trusted_sources": [],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 0,
-        "tool_signal_hits": [],
-        "editorial_signal_count": 0,
-        "internal_routes_checked": 3,
-        "query_urls": [
-          "https://groups.able2know.org/xfamily/"
-        ],
-        "discovery_score": 6
+        "discovery_score": 8
       },
-      "reason": "platform=-; service=-; identity=posts; search_intent=0; providers=0; queries=1",
+      "reason": "challenge/parked page detected",
       "error": ""
     },
     {
-      "domain": "viajemadrid.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 4,
-      "query_count": 1,
-      "final_url": "https://viajemadrid.com/es",
-      "evidence": {
-        "platform_hits": [],
-        "twitter_x_context_ok": false,
-        "brand_hits": [],
-        "header_platform_hits": [],
-        "header_brand_hits": [],
-        "header_service_hits": [],
-        "header_identity_hits": [
-          "blog"
-        ],
-        "body_service_hits": [],
-        "body_identity_hits": [
-          "blog"
-        ],
-        "service_hits": [],
-        "identity_hits": [
-          "blog"
-        ],
-        "ui_signal": false,
-        "inputs": 13,
-        "forms": 13,
-        "buttons": 37,
-        "article_count": 0,
-        "article_structure_hint": false,
-        "interactive_target_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "content_path_hint": false,
-        "content_title_hits": [],
-        "editorial_marker_hits": [],
-        "non_frontend_service_hits": [],
-        "service_kind": "unknown",
-        "header_service_identity_hint": false,
-        "single_query_service_ok": false,
-        "header_verified_search_service_ok": false,
-        "search_intent_hits": 0,
-        "query_intent_hits": 1,
-        "search_signal_hits": 1,
-        "strong_search_evidence_hint": false,
-        "search_provider_hits": [],
-        "distinct_queries": 1,
-        "search_providers": [
-          "bing-html"
-        ],
-        "search_evidence": [
-          "bing-html:experiencias con tecnología inmersiva en madrid viajemadrid.com https://viajemadrid.com › es › blog › experiencias-con-tecnologia-inmersiva... 30 de may de 2026 · descubre las mejores experiencias con tecnología inmersiva en madrid. exposiciones digitales, realidad virtual ... más información"
-        ],
-        "trusted_sources": [],
-        "fetch_via": "direct",
-        "fetch_status_code": 200,
-        "runtime_platform_hits": [],
-        "runtime_service_hits": [],
-        "runtime_framework_hits": [],
-        "runtime_service_hint": false,
-        "positive_frontend_signals": 0,
-        "tool_signal_hits": [],
-        "editorial_signal_count": 0,
-        "internal_routes_checked": 3,
-        "query_urls": [
-          "https://viajemadrid.com/es/blog/experiencias-con-tecnologia-inmersiva-en-madrid"
-        ],
-        "discovery_score": 6
-      },
-      "reason": "platform=-; service=-; identity=blog; search_intent=0; providers=0; queries=1",
-      "error": ""
-    },
-    {
-      "domain": "betaweb.github.io",
+      "domain": "findby.co.kr",
       "platform": "twitter",
       "accepted": false,
       "score": 0,
       "query_count": 1,
-      "final_url": "https://betaweb.github.io/flashjs/",
+      "final_url": "https://findby.co.kr/search/34377",
       "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [],
-        "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": true,
-        "discovery_score": 6
+        "discovery_score": 8
       },
-      "reason": "article/content page, not a frontend endpoint",
+      "reason": "challenge/parked page detected",
       "error": ""
     },
     {
-      "domain": "blog.giallozafferano.it",
-      "platform": "tumblr",
+      "domain": "www.yelp.com",
+      "platform": "twitter",
       "accepted": false,
       "score": 0,
       "query_count": 1,
-      "final_url": "https://blog.giallozafferano.it/unamanuincucina/cose-il-brunch-e-cosa-si-mangia/",
+      "final_url": "https://www.yelp.com/search?find_desc=Hotels&find_loc=Bellevue%2C%2BWA&msockid=0449c3dd0847619e3d7cdbe509ae607a",
       "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [],
-        "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": true,
-        "discovery_score": 6
+        "discovery_score": 8
       },
-      "reason": "article/content page, not a frontend endpoint",
-      "error": ""
-    },
-    {
-      "domain": "blog.leroymerlin.com.br",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://blog.leroymerlin.com.br/tamanhos-de-tv-medidas-tela-centimetros-polegadas/",
-      "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [
-          "top "
-        ],
-        "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": true,
-        "discovery_score": 6
-      },
-      "reason": "article/content page, not a frontend endpoint",
+      "reason": "challenge/parked page detected",
       "error": ""
     },
     {
       "domain": "twitterviewer.net",
       "platform": "twitter",
       "accepted": false,
-      "score": 0,
-      "query_count": 1,
+      "score": 11,
+      "query_count": 0,
       "final_url": "https://twitterviewer.net/",
       "evidence": {
-        "trusted_sources": [
-          "Web-verified seed 2026-10-03"
-        ],
-        "search_providers": [],
-        "fetch_error": "HTTPError: HTTP Error 410: Gone",
-        "status_code": 410,
-        "discovery_score": 6
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "www.answers.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://www.answers.com/",
-      "evidence": {
-        "trusted_sources": [],
-        "search_providers": [
-          "bing-html"
-        ],
-        "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests",
-        "status_code": 429,
-        "discovery_score": 6
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "www.csfd.cz",
-      "platform": "reddit",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://www.csfd.cz/en/film/921640-the-spy-who-did-it-better/overview/",
-      "evidence": {
-        "discovery_score": 6
-      },
-      "reason": "challenge/parked page detected",
-      "error": ""
-    },
-    {
-      "domain": "www.espn.com.br",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://www.espn.com.br/",
-      "evidence": {
+        "platform_hits": [],
+        "twitter_x_context_ok": false,
+        "brand_hits": [],
+        "header_platform_hits": [],
+        "header_brand_hits": [],
+        "header_service_hits": [],
+        "header_identity_hits": [],
+        "body_service_hits": [],
+        "body_identity_hits": [],
+        "service_hits": [],
+        "identity_hits": [],
+        "ui_signal": true,
+        "inputs": 0,
+        "forms": 0,
+        "buttons": 0,
+        "article_count": 0,
+        "article_structure_hint": false,
+        "interactive_target_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": true,
         "content_path_hint": false,
         "content_title_hits": [],
         "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": true,
-        "discovery_score": 6
-      },
-      "reason": "article/content page, not a frontend endpoint",
-      "error": ""
-    },
-    {
-      "domain": "www.powerplanetonline.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://www.powerplanetonline.com/es",
-      "evidence": {
-        "content_path_hint": false,
-        "content_title_hits": [
-          "top "
+        "non_frontend_service_hits": [],
+        "service_kind": "viewer/frontend",
+        "header_service_identity_hint": false,
+        "single_query_service_ok": false,
+        "header_verified_search_service_ok": false,
+        "search_intent_hits": 0,
+        "query_intent_hits": 0,
+        "search_signal_hits": 0,
+        "strong_search_evidence_hint": false,
+        "search_provider_hits": [],
+        "distinct_queries": 0,
+        "search_providers": [],
+        "search_evidence": [
+          "Web-verified viewer seed: https://twitterviewer.net/"
         ],
-        "editorial_marker_hits": [],
-        "service_path_hint": false,
-        "host_service_hint": false,
-        "article_structure_hint": true,
-        "discovery_score": 6
-      },
-      "reason": "article/content page, not a frontend endpoint",
-      "error": ""
-    },
-    {
-      "domain": "www.tumviews.com",
-      "platform": "tumblr",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://www.tumviews.com/",
-      "evidence": {
         "trusted_sources": [
           "Web-verified seed 2026-10-03"
         ],
-        "search_providers": [],
-        "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests",
-        "status_code": 429,
+        "fetch_via": "jina",
+        "fetch_status_code": null,
+        "runtime_platform_hits": [],
+        "runtime_service_hits": [],
+        "runtime_framework_hits": [],
+        "runtime_service_hint": false,
+        "positive_frontend_signals": 2,
+        "tool_signal_hits": [],
+        "editorial_signal_count": 0,
+        "internal_routes_checked": 0,
+        "query_urls": [
+          "https://twitterviewer.net/"
+        ],
         "discovery_score": 6
       },
-      "reason": "page unavailable",
+      "reason": "platform=-; service=-; identity=-; search_intent=0; providers=0; queries=0",
       "error": ""
     },
     {
@@ -4097,25 +3498,6 @@
         "fetch_error": "HTTPError: HTTP Error 429: Too Many Requests",
         "status_code": 429,
         "discovery_score": 6
-      },
-      "reason": "page unavailable",
-      "error": ""
-    },
-    {
-      "domain": "ilo.so",
-      "platform": "twitter",
-      "accepted": false,
-      "score": 0,
-      "query_count": 1,
-      "final_url": "https://ilo.so/twitter-viewer",
-      "evidence": {
-        "trusted_sources": [
-          "Web-verified seed 2026-10-03"
-        ],
-        "search_providers": [],
-        "fetch_error": "fetch failed",
-        "status_code": null,
-        "discovery_score": 5
       },
       "reason": "page unavailable",
       "error": ""
@@ -4455,15 +3837,17 @@
       "query_count": 1,
       "final_url": "https://www.gnu.org/",
       "evidence": {
-        "trusted_sources": [
-          "GitHub:highda/stealth-continued"
+        "content_path_hint": false,
+        "content_title_hits": [
+          "what is "
         ],
-        "search_providers": [],
-        "fetch_error": "URLError: <urlopen error [Errno 101] Network is unreachable>",
-        "status_code": null,
+        "editorial_marker_hits": [],
+        "service_path_hint": false,
+        "host_service_hint": false,
+        "article_structure_hint": false,
         "discovery_score": 3
       },
-      "reason": "page unavailable",
+      "reason": "article/content page, not a frontend endpoint",
       "error": ""
     },
     {
@@ -4474,15 +3858,9 @@
       "query_count": 1,
       "final_url": "https://www.sotwe.com/",
       "evidence": {
-        "trusted_sources": [
-          "Web-verified seed 2026-10-03"
-        ],
-        "search_providers": [],
-        "fetch_error": "HTTPError: HTTP Error 403: Forbidden",
-        "status_code": 403,
         "discovery_score": 3
       },
-      "reason": "page unavailable",
+      "reason": "challenge/parked page detected",
       "error": ""
     }
   ],
